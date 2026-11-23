@@ -172,7 +172,7 @@ let foundationsData = [
     "color": "#e2d8ca",
     "type": "foundation",
     "finish": "liquid",
-    "status": "good",
+    "status": "bad",
     "notes": "Pale and peachy. Does oxidize enough to look decent, but the peachiness makes it a no."
   },
   {
@@ -396,7 +396,18 @@ let foundationsData = [
     "notes": "Near-perfect but oxidizes slightly."
   },
   {
+    "brand": "Maybelline",
+    "product": "Super Stay Hybrid Powder-Foundation",
+    "shade": "118",
+    "type": "foundation",
+    "finish": "powder",
+    "status": "bad",
+    "notes": "Made me look chalky yellow and flat.",
     "id": 37,
+    "color": "#ddcec5"
+  },
+  {
+    "id": 38,
     "brand": "McoBeauty",
     "product": "Miracle Hydro Glow Oil Free Foundation",
     "shade": "Natural Beige",
@@ -407,7 +418,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 38,
+    "id": 39,
     "brand": "NARS",
     "product": "Light Reflecting Medium Coverage",
     "shade": "Mont Blanc (Light 2)",
@@ -418,7 +429,7 @@ let foundationsData = [
     "notes": "Too light and cool"
   },
   {
-    "id": 39,
+    "id": 40,
     "brand": "NARS",
     "product": "Natural Radiant Full Coverage Longwear",
     "shade": "Mont Blanc (Light 2)",
@@ -429,7 +440,7 @@ let foundationsData = [
     "notes": "Too light and cool"
   },
   {
-    "id": 40,
+    "id": 41,
     "brand": "NARS",
     "product": "Natural Radiant Longwear",
     "shade": "Deauville",
@@ -440,7 +451,7 @@ let foundationsData = [
     "notes": "Great match! Full coverage!"
   },
   {
-    "id": 41,
+    "id": 42,
     "brand": "NARS",
     "product": "Natural Radiant Longwear",
     "shade": "Punjab (Medium 1)",
@@ -451,7 +462,7 @@ let foundationsData = [
     "notes": "Too dark!"
   },
   {
-    "id": 42,
+    "id": 43,
     "brand": "NYX",
     "product": "Bare with Me Concealer Serum",
     "shade": "3 Vanilla",
@@ -462,7 +473,7 @@ let foundationsData = [
     "notes": "Tad too light for undereyes"
   },
   {
-    "id": 43,
+    "id": 44,
     "brand": "NYX",
     "product": "Bare with Me Concealer Serum",
     "shade": "4 Beige",
@@ -473,7 +484,7 @@ let foundationsData = [
     "notes": "Near perfect!"
   },
   {
-    "id": 44,
+    "id": 45,
     "brand": "NYX",
     "product": "Make 'Em Wonder",
     "shade": "06 Light",
@@ -484,7 +495,7 @@ let foundationsData = [
     "notes": "Too pale, but texture is light and coverage seems like it could be nice."
   },
   {
-    "id": 45,
+    "id": 46,
     "brand": "NYX",
     "product": "Make 'Em Wonder",
     "shade": "08 Vanilla",
@@ -495,7 +506,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 46,
+    "id": 47,
     "brand": "NYX",
     "product": "Make 'Em Wonder",
     "shade": "11 Classic Ivory",
@@ -514,7 +525,7 @@ let foundationsData = [
     "finish": "satin",
     "status": "good",
     "notes": "Creamy, high coverage. Wouldn't use every day because it's very PINK.",
-    "id": 47
+    "id": 48
   },
   {
     "brand": "NYX",
@@ -525,7 +536,7 @@ let foundationsData = [
     "finish": "liquid",
     "status": "good",
     "notes": "Decent coverage after 2 layers. Shade is just too yellow for undereyes.",
-    "id": 48
+    "id": 49
   },
   {
     "brand": "Physicians Formula",
@@ -536,10 +547,10 @@ let foundationsData = [
     "finish": "powder",
     "status": "bad",
     "notes": "Good coverage, good shade despite terrible shade range. Returned this ONLY due to it having a high metallic finish!",
-    "id": 49
+    "id": 50
   },
   {
-    "id": 50,
+    "id": 51,
     "brand": "Revlon",
     "product": "ColorStay Longwear Normal/Dry",
     "shade": "180 Sand Beige",
@@ -550,7 +561,7 @@ let foundationsData = [
     "notes": "Great for summer. 150 Buff may be better for winter."
   },
   {
-    "id": 51,
+    "id": 52,
     "brand": "Revlon",
     "product": "ColorStay Longwear Oily/Combination",
     "shade": "150 Buff",
@@ -561,7 +572,7 @@ let foundationsData = [
     "notes": "Way too drying. Switching to Normal/Dry formula."
   },
   {
-    "id": 52,
+    "id": 53,
     "brand": "Revlon",
     "product": "Whipped Creme",
     "shade": "200 Sand Beige",
@@ -572,7 +583,7 @@ let foundationsData = [
     "notes": "Great coverage. Summer shade."
   },
   {
-    "id": 53,
+    "id": 54,
     "brand": "Revlon",
     "product": "Whipped Creme",
     "shade": "220 Nude",
@@ -591,7 +602,7 @@ let foundationsData = [
     "finish": "liquid",
     "status": "bad",
     "notes": "Loved the coverage but realized it dried very cakey. Shade too pale.",
-    "id": 54
+    "id": 55
   },
   {
     "brand": "Rimmel",
@@ -602,7 +613,7 @@ let foundationsData = [
     "finish": "liquid",
     "status": "bad",
     "notes": "Shade too pale. Can't remember if this was darker or lighter than 030?",
-    "id": 55
+    "id": 56
   },
   {
     "brand": "Rimmel",
@@ -613,10 +624,10 @@ let foundationsData = [
     "finish": "liquid",
     "status": "bad",
     "notes": "Shade nearly perfect, but dried very cakey.",
-    "id": 56
+    "id": 57
   },
   {
-    "id": 57,
+    "id": 58,
     "brand": "Sephora Collection",
     "product": "Microsmooth Multi-Tasking Baked Face Powder",
     "shade": "15 Fair",
@@ -627,7 +638,7 @@ let foundationsData = [
     "notes": "Used to love this but it's no longer smoothing."
   },
   {
-    "id": 58,
+    "id": 59,
     "brand": "Smashbox",
     "product": "Studio Skin 24 Hour Wear Hydra",
     "shade": "1.1",
@@ -638,7 +649,7 @@ let foundationsData = [
     "notes": "Great match! Medium, buildable coverage. Hydrating and smooths the skin texture."
   },
   {
-    "id": 59,
+    "id": 60,
     "brand": "Soap & Glory",
     "product": "Kick-Ass",
     "shade": "02W",
@@ -649,7 +660,7 @@ let foundationsData = [
     "notes": "Great match! May be the closest to my skintone? Light-to-medium, buildable coverage."
   },
   {
-    "id": 60,
+    "id": 61,
     "brand": "Tom Ford",
     "product": "Traceless Soft Matte",
     "shade": "2.0 Buff",
@@ -660,7 +671,7 @@ let foundationsData = [
     "notes": "Great match! Could try 1.5 Cream for a rosier shade? Formula a little sheer."
   },
   {
-    "id": 61,
+    "id": 62,
     "brand": "Too Faced",
     "product": "Born This Way 24-Hour Matte",
     "shade": "Light Beige",
@@ -671,7 +682,7 @@ let foundationsData = [
     "notes": "SO GOOD! Tad too orange? Try Vanilla or Warm Nude, as they should be lighter."
   },
   {
-    "id": 62,
+    "id": 63,
     "brand": "Too Faced",
     "product": "Born This Way Ethereal Light Illuminating Smoothing",
     "shade": "Graham Cracker",
@@ -682,7 +693,7 @@ let foundationsData = [
     "notes": "Too pale & yellow: gave to Coralie."
   },
   {
-    "id": 63,
+    "id": 64,
     "brand": "Too Faced",
     "product": "Born This Way Super Coverage Multi-Use Sculpting",
     "shade": "Almond",
@@ -693,7 +704,7 @@ let foundationsData = [
     "notes": "Too yellow! Mix with other concealers to make it work."
   },
   {
-    "id": 64,
+    "id": 65,
     "brand": "Urban Decay",
     "product": "Stay Naked The Fix Powder",
     "shade": "40NN",
@@ -704,7 +715,7 @@ let foundationsData = [
     "notes": "Velvet-matte, full coverage. Great summer shade; too dark for winter."
   },
   {
-    "id": 65,
+    "id": 66,
     "brand": "Wander Beauty",
     "product": "Nude Illusion",
     "shade": "Light Medium",
@@ -715,7 +726,7 @@ let foundationsData = [
     "notes": "Oxidizes a little; super smooth application! Want to try again!"
   },
   {
-    "id": 66,
+    "id": 67,
     "brand": "Wet n Wild",
     "product": "Photo Focus Dewy",
     "shade": "Bronze Beige",
@@ -726,7 +737,7 @@ let foundationsData = [
     "notes": "Stinks like paint! Almost perfect but oxidizes a tad too orange."
   },
   {
-    "id": 67,
+    "id": 68,
     "brand": "Wet n Wild",
     "product": "Photo Focus Dewy",
     "shade": "Nude Ivory",
