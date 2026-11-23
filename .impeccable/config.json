@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-11-23T01:18:32.826Z",
+        "reason": "Kristina's theme brief named Plus Jakarta Sans as the UI font"
+      }
+    ]
+  }
+}
