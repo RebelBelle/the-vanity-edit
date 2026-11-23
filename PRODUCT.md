@@ -1,4 +1,7 @@
-# Foundation Tracker
+# The Vanity Edit
+
+## Name
+The Vanity Edit (was Foundation Tracker). Named to grow beyond foundation into lipstick, blush and the rest of the makeup bag.
 
 ## Users
 Personal beauty & skincare tracker for makeup foundation enthusiasts. Single user, self-administered.

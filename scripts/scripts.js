@@ -145,6 +145,11 @@ function resetFilters() {
     });
     // Refresh the UI with the original full dataset
     displayResults(foundationsData);
+    document.getElementById('search')?.classList.remove('has-value');
+    if (document.activeElement !== filterElements.search) {
+        document.getElementById('search')?.classList.remove('is-open');
+        document.getElementById('search-toggle')?.setAttribute('aria-expanded', 'false');
+    }
 }
 
 const gridViewToggle = document.getElementById('toggle-grid');
@@ -160,14 +165,70 @@ const switchView = function(view) {
     // Button states
     gridViewToggle.classList.toggle('active', isGrid);
     listViewToggle.classList.toggle('active', !isGrid);
+    gridViewToggle.setAttribute('aria-pressed', String(isGrid));
+    listViewToggle.setAttribute('aria-pressed', String(!isGrid));
+    try { localStorage.setItem('view', view); } catch (e) {}
 };
 
 // Event Listeners
 gridViewToggle.addEventListener('click', () => switchView('grid'));
 listViewToggle.addEventListener('click', () => switchView('list'));
 
-// Initialization
-switchView('grid');
+// Initialization: list by default, remember the last choice
+let savedView = 'list';
+try { savedView = localStorage.getItem('view') === 'grid' ? 'grid' : 'list'; } catch (e) {}
+switchView(savedView);
+
+// ==== SEARCH ====
+// "Search" opens into a field at the top right; Escape or Close shuts it.
+const searchBox = document.getElementById('search');
+const searchToggle = document.getElementById('search-toggle');
+const searchClose = document.getElementById('search-close');
+const searchInput = filterElements.search;
+
+function openSearch() {
+    searchBox.classList.add('is-open');
+    searchToggle.setAttribute('aria-expanded', 'true');
+    searchInput.focus();
+}
+function closeSearch({ clear = false } = {}) {
+    if (clear && searchInput.value) {
+        searchInput.value = '';
+        filterResults();
+    }
+    if (searchInput.value) return; // keep an active search visible
+    searchBox.classList.remove('is-open');
+    searchToggle.setAttribute('aria-expanded', 'false');
+    searchToggle.focus({ preventScroll: true });
+}
+searchToggle.addEventListener('click', openSearch);
+searchClose.addEventListener('click', () => closeSearch({ clear: true }));
+searchInput.addEventListener('input', () => {
+    searchBox.classList.toggle('has-value', searchInput.value !== '');
+});
+searchInput.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+        event.preventDefault();
+        closeSearch({ clear: true });
+    }
+});
+searchBox.addEventListener('focusout', () => {
+    setTimeout(() => {
+        if (!searchBox.contains(document.activeElement) && !searchInput.value) {
+            searchBox.classList.remove('is-open');
+            searchToggle.setAttribute('aria-expanded', 'false');
+        }
+    }, 0);
+});
+
+// ==== TOOLTIPS ====
+// Escape hides an open tooltip (WCAG 1.4.13) until the pointer or focus moves on.
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') document.body.classList.add('tooltips-hidden');
+});
+['mouseover', 'focusin'].forEach(type => {
+    document.addEventListener(type, () => document.body.classList.remove('tooltips-hidden'));
+});
 
 // ==== MODAL FUNCTIONALITY ====
 function initializeModal() {
@@ -203,12 +264,12 @@ function openModal(foundation) {
     }
     
     // Make main content inert while modal is open
-    document.querySelector('.sm\\:container').parentElement.inert = true;
+    document.querySelector('.page').inert = true;
     
     modal.showModal();
     
     // Restore inert when modal closes
     modal.addEventListener('close', () => {
-        document.querySelector('.sm\\:container').parentElement.inert = false;
+        document.querySelector('.page').inert = false;
     }, { once: true });
 }

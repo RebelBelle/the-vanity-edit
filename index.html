@@ -3,83 +3,100 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Kristina Lemasson - Foundation Tracker</title>
-        <script src="https://cdn.tailwindcss.com"></script>
+        <title>The Vanity Edit - Kristina Lemasson</title>
+        <meta name="description" content="Kristina's personal foundation and concealer tracker: every shade tried, with Holy Grail, Pass or To swatch verdicts and notes.">
         <script src="https://kit.fontawesome.com/f2a8d85922.js" crossorigin="anonymous"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
         <link href="styles.css" rel="stylesheet">
     </head>
-    <body class="min-h-screen flex justify-center items-start">
-        <div class="sm:container sm:mx-auto page">
+    <body>
+        <div class="page">
             <header class="site-header">
-                <h1 class="site-logo">The Foundation Edit</h1>
-            </header>
-            <div class="search-row">
-                <label for="filter-search" class="sr-only">Search</label>
-                <input type="text" id="filter-search" placeholder="Search by brand, product, or shade" />
-            </div>
-            <div class="mb-6">
-                <div class="flex justify-between items-center mb-6">
-                    <div class="flex items-center">
-                        <span id="results-count" class="results-count" aria-live="polite"></span>
-                    </div>
-                    <nav class="tab-bar" aria-label="View and filters">
-                        <button type="button" id="toggle-filters" class="tab collapsed" aria-label="Filters">
-                            <i class="fa fa-sliders" aria-hidden="true"></i>
-                            <span class="tab-label">Filters</span>
+                <h1 class="site-logo"><img src="src/images/the-vanity-edit-logo.svg" alt="The Vanity Edit" width="458" height="160"></h1>
+                <div class="search" id="search">
+                    <button type="button" class="search-toggle" id="search-toggle" aria-expanded="false" aria-controls="search-field">
+                        <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                        <span class="search-toggle-label">Search</span>
+                    </button>
+                    <div class="search-field" id="search-field">
+                        <span class="search-icon" aria-hidden="true"><i class="fas fa-magnifying-glass"></i></span>
+                        <label for="filter-search" class="sr-only">Search by brand, product, or shade</label>
+                        <input type="search" id="filter-search" placeholder="Type a brand, product or shade" autocomplete="off" />
+                        <button type="button" class="search-close" id="search-close" aria-label="Close search" data-tooltip="Close search">
+                            <i class="fas fa-times" aria-hidden="true"></i>
                         </button>
-                        <div class="tab-group">
-                            <button type="button" id="toggle-list" class="tab">
-                                <i class="fas fa-list" aria-hidden="true"></i>
-                                <span class="sr-only">List</span>
-                            </button>
-                            <button type="button" id="toggle-grid" class="tab">
-                                <i class="fas fa-th" aria-hidden="true"></i>
-                                <span class="sr-only">Grid</span>
-                            </button>
-                        </div>
-                    </nav>
-                </div>
-                <div id="filter-container" class="filter-container collapsed">
-                    <div class="filter-row">
-                        <label for="filter-type" class="sr-only">Type</label>
-                        <select id="filter-type" class="filter-select">
-                            <option value="">All Types</option>
-                            <option value="foundation">Foundation</option>
-                            <option value="concealer">Concealer</option>
-                        </select>
-                        <label for="filter-finish" class="sr-only">Finish</label>
-                        <select id="filter-finish" class="filter-select">
-                            <option value="">All Finishes</option>
-                            <option value="liquid">Liquid</option>
-                            <option value="powder">Powder</option>
-                            <option value="matte">Matte</option>
-                            <option value="dewy">Dewy</option>
-                            <option value="satin">Satin</option>
-                        </select>
-                        <label for="filter-brand" class="sr-only">Brand</label>
-                        <select id="filter-brand" class="filter-select">
-                            <option value="">All Brands</option>
-                        </select>
-                        <label for="filter-status" class="sr-only">Status</label>
-                        <select id="filter-status" class="filter-select">
-                            <option value="">All Statuses</option>
-                            <option value="good">Holy Grail</option>
-                            <option value="bad">Pass</option>
-                            <option value="untested">To swatch</option>
-                        </select>
-                        <button id="filter-reset" type="button" class="btn btn-primary">Reset</button>
                     </div>
                 </div>
-                <div id="results-container" class="results"></div>
+            </header>
+            <div class="browse">
+                <aside id="filter-container" class="filter-container collapsed" aria-label="Filters">
+                    <h2 class="filter-heading">Filter</h2>
+                    <div class="filter-row">
+                        <div class="filter-field">
+                            <label for="filter-type" class="filter-label">Type</label>
+                            <select id="filter-type" class="filter-select">
+                                <option value="">All Types</option>
+                                <option value="foundation">Foundation</option>
+                                <option value="concealer">Concealer</option>
+                            </select>
+                        </div>
+                        <div class="filter-field">
+                            <label for="filter-finish" class="filter-label">Finish</label>
+                            <select id="filter-finish" class="filter-select">
+                                <option value="">All Finishes</option>
+                                <option value="liquid">Liquid</option>
+                                <option value="powder">Powder</option>
+                                <option value="matte">Matte</option>
+                                <option value="dewy">Dewy</option>
+                                <option value="satin">Satin</option>
+                            </select>
+                        </div>
+                        <div class="filter-field">
+                            <label for="filter-brand" class="filter-label">Brand</label>
+                            <select id="filter-brand" class="filter-select">
+                                <option value="">All Brands</option>
+                            </select>
+                        </div>
+                        <div class="filter-field">
+                            <label for="filter-status" class="filter-label">Status</label>
+                            <select id="filter-status" class="filter-select">
+                                <option value="">All Statuses</option>
+                                <option value="good">Holy Grail</option>
+                                <option value="bad">Pass</option>
+                                <option value="untested">To swatch</option>
+                            </select>
+                        </div>
+                        <button id="filter-reset" type="button" class="btn btn-secondary">Reset</button>
+                    </div>
+                </aside>
+                <div class="browse-main">
+                    <div class="toolbar">
+                        <span id="results-count" class="results-count" aria-live="polite"></span>
+                        <nav class="tab-bar" aria-label="View and filters">
+                            <button type="button" id="toggle-filters" class="tab collapsed" aria-label="Filters" data-tooltip="Filters">
+                                <i class="fa fa-sliders" aria-hidden="true"></i>
+                                <span class="tab-label">Filters</span>
+                            </button>
+                            <div class="tab-group">
+                                <button type="button" id="toggle-list" class="tab" aria-label="List view" data-tooltip="List view">
+                                    <i class="fas fa-list" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" id="toggle-grid" class="tab" aria-label="Grid view" data-tooltip="Grid view">
+                                    <i class="fas fa-th" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </nav>
+                    </div>
+                    <div id="results-container" class="results"></div>
+                </div>
             </div>
         </div>
 
         <!-- Expanded Swatch Modal -->
-        <dialog id="swatch-modal" class="swatch-modal">
-            <button id="modal-close" class="modal-close" aria-label="Close"><i class="fas fa-times" aria-hidden="true"></i></button>
+        <dialog id="swatch-modal" class="swatch-modal" aria-labelledby="modal-product">
+            <button id="modal-close" class="modal-close" aria-label="Close" data-tooltip="Close" data-tooltip-pos="left"><i class="fas fa-times" aria-hidden="true"></i></button>
             <div class="modal-content">
                 <div class="modal-swatch-container">
                     <div id="modal-swatch" class="modal-swatch"></div>
