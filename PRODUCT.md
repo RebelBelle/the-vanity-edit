@@ -1,0 +1,33 @@
+# Foundation Tracker
+
+## Users
+Personal beauty & skincare tracker for makeup foundation enthusiasts. Single user, self-administered.
+
+## Product Purpose
+A web-based database and search interface to catalog makeup foundation products, shades, and undertones. Users need to quickly find and track foundation effectiveness across brands, finishes, and undertones.
+
+Key workflows:
+- **Search & filter** foundations by brand, product name, shade, finish (liquid/powder), and status (Holy Grail / Pass / To swatch)
+- **Toggle views** between list and grid layouts for browsing
+- **Track status** for each foundation: Holy Grail (works), Pass (doesn't), or To swatch (not tested yet)
+- **Reference swatches** with deterministic hex codes generated from shade characteristics
+
+## Brand & Tone
+Clean, chic beauty shop: like browsing a well-edited makeup store, not a spreadsheet. Pure white and neutral so shades read true, a signature script logo, light geometric type, flat product tiles. Still a tool first: fast to scan and filter.
+
+Inspiration: miamiamine.com, thebeautylookbook.com, beautysense.ca, boutiquekitsch.com (closest match).
+
+## Anti-references
+- Beige, cream or tinted page backgrounds (they distort shade colour)
+- Glassy, heavily rounded cards with soft drop shadows (generic "AI" look)
+- Bookish or italic display serifs for headings
+- Dark mode by default (this is a utility tool used in varying light conditions)
+
+## Strategic Principles
+1. **Speed** — find and filter foundations instantly
+2. **Reliability** — consistent swatch generation, accurate property tracking
+3. **Personal** — single user, solo project; design for direct, unmediated use
+4. **Grow gracefully** — support expanding catalogs (50+ foundations) without interface bloat
+
+## Register
+Product (design serves the tool, not the other way around)
