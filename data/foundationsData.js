@@ -44,7 +44,18 @@ let foundationsData = [
     "notes": "Dries too dark; emphasizes dryness"
   },
   {
-    "id": 5,
+    "brand": "Dose Of Colors",
+    "product": "Meet Your Hue Foundation",
+    "shade": "114 Light",
+    "color": "#dbd2cc",
+    "type": "foundation",
+    "finish": "matte",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 0.96 (indistinguishable).",
+    "id": 5
+  },
+  {
+    "id": 6,
     "brand": "Elf",
     "product": "Acne-Fighting",
     "shade": "Porcelain",
@@ -55,7 +66,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 6,
+    "id": 7,
     "brand": "Elf",
     "product": "Camo Powder Foundation",
     "shade": "Light 210N",
@@ -66,7 +77,7 @@ let foundationsData = [
     "notes": "Too orange"
   },
   {
-    "id": 7,
+    "id": 8,
     "brand": "Elf",
     "product": "Camo Powder Foundation",
     "shade": "Light 280N",
@@ -77,7 +88,7 @@ let foundationsData = [
     "notes": "Too dark"
   },
   {
-    "id": 8,
+    "id": 9,
     "brand": "Elf",
     "product": "Soft Glam",
     "shade": "21 Light Neutral",
@@ -88,7 +99,7 @@ let foundationsData = [
     "notes": "Dries too peachy; no shades match me"
   },
   {
-    "id": 9,
+    "id": 10,
     "brand": "Essence",
     "product": "Camouflage 2-in-1 Make-Up & Concealer",
     "shade": "20 Nude Beige",
@@ -99,7 +110,7 @@ let foundationsData = [
     "notes": "Too pale for summer?"
   },
   {
-    "id": 10,
+    "id": 11,
     "brand": "Estee Lauder",
     "product": "Double Wear Maximum Cover Camouflage",
     "shade": "1N3 Creamy Vanilla",
@@ -110,7 +121,7 @@ let foundationsData = [
     "notes": "Very drying. Shade is decent but tad dark. Smells rancid."
   },
   {
-    "id": 11,
+    "id": 12,
     "brand": "Estee Lauder",
     "product": "Double Wear Stay-in-Place",
     "shade": "1N1 Ivory Nude",
@@ -121,7 +132,7 @@ let foundationsData = [
     "notes": "Too pale, even in winter!"
   },
   {
-    "id": 12,
+    "id": 13,
     "brand": "Estee Lauder",
     "product": "Double Wear Stay-in-Place",
     "shade": "1N2 Ecru",
@@ -132,7 +143,51 @@ let foundationsData = [
     "notes": "Good for winter but tad too light for summer. I can make it work though, as it does oxidize."
   },
   {
-    "id": 13,
+    "brand": "Fenty Beauty",
+    "product": "Pro Filt'r Soft Matte Longwear Foundation",
+    "shade": "190",
+    "color": "#b5a892",
+    "type": "foundation",
+    "finish": "matte",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 0.61 (indistinguishable).",
+    "id": 14
+  },
+  {
+    "brand": "Hourglass",
+    "product": "Immaculate Liquid Powder Foundation",
+    "shade": "Buff",
+    "color": "#d2c7a7",
+    "type": "foundation",
+    "finish": "matte",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 0.83 (indistinguishable).",
+    "id": 15
+  },
+  {
+    "brand": "Huda Beauty",
+    "product": "#FauxFilter Skin Finish Buildable Coverage Foundation Stick",
+    "shade": "350G",
+    "color": "#cebdab",
+    "type": "foundation",
+    "finish": "natural",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 0.51 (indistinguishable).",
+    "id": 16
+  },
+  {
+    "brand": "J.Cat Beauty",
+    "product": "Skinsurance Max Coverage Silky Foundation",
+    "shade": "Custard",
+    "color": "#cec4ab",
+    "type": "foundation",
+    "finish": "liquid",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 1.06 (very close).",
+    "id": 17
+  },
+  {
+    "id": 18,
     "brand": "KVD",
     "product": "Good Apple",
     "shade": "015 Light",
@@ -143,7 +198,7 @@ let foundationsData = [
     "notes": "Too light, too yellow, looks \"off\""
   },
   {
-    "id": 14,
+    "id": 19,
     "brand": "KVD",
     "product": "Good Apple",
     "shade": "027 Medium",
@@ -151,10 +206,10 @@ let foundationsData = [
     "type": "foundation",
     "finish": "liquid",
     "status": "good",
-    "notes": "Great summer shade; can go on too thick"
+    "notes": "Great summer shade, can only wear when tan; can go on too thick"
   },
   {
-    "id": 15,
+    "id": 20,
     "brand": "KVD",
     "product": "Lock-It",
     "shade": "48 Light",
@@ -165,7 +220,7 @@ let foundationsData = [
     "notes": "Perfect shade; texture too thick"
   },
   {
-    "id": 16,
+    "id": 21,
     "brand": "L'Oréal",
     "product": "Fresh Wear",
     "shade": "410 Ivory",
@@ -176,7 +231,7 @@ let foundationsData = [
     "notes": "Pale and peachy. Does oxidize enough to look decent, but the peachiness makes it a no."
   },
   {
-    "id": 17,
+    "id": 22,
     "brand": "L'Oréal",
     "product": "Fresh Wear",
     "shade": "415 Rose Ivory",
@@ -187,7 +242,7 @@ let foundationsData = [
     "notes": "Too pink"
   },
   {
-    "id": 18,
+    "id": 23,
     "brand": "L'Oréal",
     "product": "Fresh Wear",
     "shade": "420 True Beige",
@@ -198,7 +253,7 @@ let foundationsData = [
     "notes": "Too olive"
   },
   {
-    "id": 19,
+    "id": 24,
     "brand": "L'Oréal",
     "product": "Fresh Wear",
     "shade": "425 Linen",
@@ -209,7 +264,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 20,
+    "id": 25,
     "brand": "L'Oréal",
     "product": "Fresh Wear Powder Foundation",
     "shade": "130 True Beige",
@@ -227,11 +282,11 @@ let foundationsData = [
     "finish": "dewy",
     "status": "good",
     "notes": "Perfect shade, very little oxidation. Thinner consistency and less coverage than Pro Matte, but finish is gorgeous.",
-    "id": 21,
+    "id": 26,
     "color": "#e8d7cf"
   },
   {
-    "id": 22,
+    "id": 27,
     "brand": "L'Oréal",
     "product": "Pro Matte",
     "shade": "101.5 Ivory Buff",
@@ -242,7 +297,7 @@ let foundationsData = [
     "notes": "Near perfect, but oxidizes. Can't use in winter."
   },
   {
-    "id": 23,
+    "id": 28,
     "brand": "L'Oréal",
     "product": "Pro Matte",
     "shade": "102 Shell Beige",
@@ -253,7 +308,7 @@ let foundationsData = [
     "notes": "Too pink"
   },
   {
-    "id": 24,
+    "id": 29,
     "brand": "L'Oréal",
     "product": "Pro Matte",
     "shade": "102.5 Natural Rose",
@@ -264,7 +319,7 @@ let foundationsData = [
     "notes": "Too yellow after oxidizing"
   },
   {
-    "id": 25,
+    "id": 30,
     "brand": "L'Oréal",
     "product": "Pro Matte",
     "shade": "103 Natural Buff",
@@ -275,7 +330,7 @@ let foundationsData = [
     "notes": "Too orange"
   },
   {
-    "id": 26,
+    "id": 31,
     "brand": "L'Oréal",
     "product": "Pro Matte",
     "shade": "104.5 Nude Buff",
@@ -294,10 +349,10 @@ let foundationsData = [
     "finish": "liquid",
     "status": "good",
     "notes": "Good shade. Need to try again to compare the finish and coverage against Pro Glow.",
-    "id": 27
+    "id": 32
   },
   {
-    "id": 28,
+    "id": 33,
     "brand": "L'Oréal",
     "product": "True Match",
     "shade": "W3 Nude Beige",
@@ -308,7 +363,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 29,
+    "id": 34,
     "brand": "Makeup Revolution",
     "product": "Conceal & Define Satin Matte Powder",
     "shade": "P8.5",
@@ -319,7 +374,7 @@ let foundationsData = [
     "notes": "One of my best powder foundation matches! Discontinued."
   },
   {
-    "id": 30,
+    "id": 35,
     "brand": "Maybelline",
     "product": "Age Rewind Eraser Dark Circles",
     "shade": "Brightener",
@@ -330,7 +385,7 @@ let foundationsData = [
     "notes": "Great brightening effect and coverage!"
   },
   {
-    "id": 31,
+    "id": 36,
     "brand": "Maybelline",
     "product": "Age Rewind Eraser Dark Circles",
     "shade": "Light Honey",
@@ -341,29 +396,29 @@ let foundationsData = [
     "notes": "Great match and coverage!"
   },
   {
-    "id": 32,
+    "id": 37,
     "brand": "Maybelline",
     "product": "Fit Me Hydrate & Smooth",
     "shade": "120 Classic Ivory",
     "color": "#e1c6bc",
     "type": "foundation",
     "finish": "dewy",
-    "status": "good",
+    "status": "bad",
     "notes": "Smooth, medium coverage, slightly too dark and peachy. Try mixing with 118?"
   },
   {
-    "id": 33,
+    "id": 38,
     "brand": "Maybelline",
     "product": "Fit Me Matte & Poreless",
     "shade": "118 Light Beige",
     "color": "#ddcec5",
     "type": "foundation",
     "finish": "matte",
-    "status": "good",
+    "status": "bad",
     "notes": "Smooth, medium coverage, a little too \"green/olive\" for me. Try mixing with 120?"
   },
   {
-    "id": 34,
+    "id": 39,
     "brand": "Maybelline",
     "product": "Fit Me Matte & Poreless Powder",
     "shade": "128 Warm Nude",
@@ -382,10 +437,10 @@ let foundationsData = [
     "finish": "satin",
     "status": "bad",
     "notes": "Creamy, decent shade. Not enough coverage considering it's in stick form.",
-    "id": 35
+    "id": 40
   },
   {
-    "id": 36,
+    "id": 41,
     "brand": "Maybelline",
     "product": "Super Stay 24HR Skin Tint Foundation",
     "shade": "118",
@@ -403,11 +458,11 @@ let foundationsData = [
     "finish": "powder",
     "status": "bad",
     "notes": "Made me look chalky yellow and flat.",
-    "id": 37,
+    "id": 42,
     "color": "#ddcec5"
   },
   {
-    "id": 38,
+    "id": 43,
     "brand": "McoBeauty",
     "product": "Miracle Hydro Glow Oil Free Foundation",
     "shade": "Natural Beige",
@@ -418,7 +473,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 39,
+    "id": 44,
     "brand": "NARS",
     "product": "Light Reflecting Medium Coverage",
     "shade": "Mont Blanc (Light 2)",
@@ -429,7 +484,7 @@ let foundationsData = [
     "notes": "Too light and cool"
   },
   {
-    "id": 40,
+    "id": 45,
     "brand": "NARS",
     "product": "Natural Radiant Full Coverage Longwear",
     "shade": "Mont Blanc (Light 2)",
@@ -440,7 +495,7 @@ let foundationsData = [
     "notes": "Too light and cool"
   },
   {
-    "id": 41,
+    "id": 46,
     "brand": "NARS",
     "product": "Natural Radiant Longwear",
     "shade": "Deauville",
@@ -451,7 +506,7 @@ let foundationsData = [
     "notes": "Great match! Full coverage!"
   },
   {
-    "id": 42,
+    "id": 47,
     "brand": "NARS",
     "product": "Natural Radiant Longwear",
     "shade": "Punjab (Medium 1)",
@@ -462,7 +517,7 @@ let foundationsData = [
     "notes": "Too dark!"
   },
   {
-    "id": 43,
+    "id": 48,
     "brand": "NYX",
     "product": "Bare with Me Concealer Serum",
     "shade": "3 Vanilla",
@@ -473,7 +528,7 @@ let foundationsData = [
     "notes": "Tad too light for undereyes"
   },
   {
-    "id": 44,
+    "id": 49,
     "brand": "NYX",
     "product": "Bare with Me Concealer Serum",
     "shade": "4 Beige",
@@ -484,7 +539,7 @@ let foundationsData = [
     "notes": "Near perfect!"
   },
   {
-    "id": 45,
+    "id": 50,
     "brand": "NYX",
     "product": "Make 'Em Wonder",
     "shade": "06 Light",
@@ -495,7 +550,7 @@ let foundationsData = [
     "notes": "Too pale, but texture is light and coverage seems like it could be nice."
   },
   {
-    "id": 46,
+    "id": 51,
     "brand": "NYX",
     "product": "Make 'Em Wonder",
     "shade": "08 Vanilla",
@@ -506,7 +561,7 @@ let foundationsData = [
     "notes": ""
   },
   {
-    "id": 47,
+    "id": 52,
     "brand": "NYX",
     "product": "Make 'Em Wonder",
     "shade": "11 Classic Ivory",
@@ -525,7 +580,7 @@ let foundationsData = [
     "finish": "satin",
     "status": "good",
     "notes": "Creamy, high coverage. Wouldn't use every day because it's very PINK.",
-    "id": 48
+    "id": 53
   },
   {
     "brand": "NYX",
@@ -536,7 +591,18 @@ let foundationsData = [
     "finish": "liquid",
     "status": "good",
     "notes": "Decent coverage after 2 layers. Shade is just too yellow for undereyes.",
-    "id": 49
+    "id": 54
+  },
+  {
+    "brand": "Pacifica",
+    "product": "Alight Clean Foundation",
+    "shade": "31CL Cool Light",
+    "color": "#d2bdac",
+    "type": "foundation",
+    "finish": "liquid",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 0.86 (indistinguishable).",
+    "id": 55
   },
   {
     "brand": "Physicians Formula",
@@ -547,10 +613,10 @@ let foundationsData = [
     "finish": "powder",
     "status": "bad",
     "notes": "Good coverage, good shade despite terrible shade range. Returned this ONLY due to it having a high metallic finish!",
-    "id": 50
+    "id": 56
   },
   {
-    "id": 51,
+    "id": 57,
     "brand": "Revlon",
     "product": "ColorStay Longwear Normal/Dry",
     "shade": "180 Sand Beige",
@@ -561,7 +627,7 @@ let foundationsData = [
     "notes": "Great for summer. 150 Buff may be better for winter."
   },
   {
-    "id": 52,
+    "id": 58,
     "brand": "Revlon",
     "product": "ColorStay Longwear Oily/Combination",
     "shade": "150 Buff",
@@ -572,7 +638,7 @@ let foundationsData = [
     "notes": "Way too drying. Switching to Normal/Dry formula."
   },
   {
-    "id": 53,
+    "id": 59,
     "brand": "Revlon",
     "product": "Whipped Creme",
     "shade": "200 Sand Beige",
@@ -583,7 +649,7 @@ let foundationsData = [
     "notes": "Great coverage. Summer shade."
   },
   {
-    "id": 54,
+    "id": 60,
     "brand": "Revlon",
     "product": "Whipped Creme",
     "shade": "220 Nude",
@@ -602,7 +668,7 @@ let foundationsData = [
     "finish": "liquid",
     "status": "bad",
     "notes": "Loved the coverage but realized it dried very cakey. Shade too pale.",
-    "id": 55
+    "id": 61
   },
   {
     "brand": "Rimmel",
@@ -613,7 +679,7 @@ let foundationsData = [
     "finish": "liquid",
     "status": "bad",
     "notes": "Shade too pale. Can't remember if this was darker or lighter than 030?",
-    "id": 56
+    "id": 62
   },
   {
     "brand": "Rimmel",
@@ -624,10 +690,10 @@ let foundationsData = [
     "finish": "liquid",
     "status": "bad",
     "notes": "Shade nearly perfect, but dried very cakey.",
-    "id": 57
+    "id": 63
   },
   {
-    "id": 58,
+    "id": 64,
     "brand": "Sephora Collection",
     "product": "Microsmooth Multi-Tasking Baked Face Powder",
     "shade": "15 Fair",
@@ -638,7 +704,18 @@ let foundationsData = [
     "notes": "Used to love this but it's no longer smoothing."
   },
   {
-    "id": 59,
+    "brand": "Shiseido",
+    "product": "Synchro Skin Self-Refreshing Custom Finish Powder Foundation",
+    "shade": "160 Shell",
+    "color": "#cdb19d",
+    "type": "foundation",
+    "finish": "powder",
+    "status": "untested",
+    "notes": "Shade finder match for NARS Deauville, ΔE 1.09 (very close).",
+    "id": 65
+  },
+  {
+    "id": 66,
     "brand": "Smashbox",
     "product": "Studio Skin 24 Hour Wear Hydra",
     "shade": "1.1",
@@ -649,7 +726,7 @@ let foundationsData = [
     "notes": "Great match! Medium, buildable coverage. Hydrating and smooths the skin texture."
   },
   {
-    "id": 60,
+    "id": 67,
     "brand": "Soap & Glory",
     "product": "Kick-Ass",
     "shade": "02W",
@@ -660,7 +737,7 @@ let foundationsData = [
     "notes": "Great match! May be the closest to my skintone? Light-to-medium, buildable coverage."
   },
   {
-    "id": 61,
+    "id": 68,
     "brand": "Tom Ford",
     "product": "Traceless Soft Matte",
     "shade": "2.0 Buff",
@@ -671,18 +748,18 @@ let foundationsData = [
     "notes": "Great match! Could try 1.5 Cream for a rosier shade? Formula a little sheer."
   },
   {
-    "id": 62,
+    "id": 69,
     "brand": "Too Faced",
     "product": "Born This Way 24-Hour Matte",
     "shade": "Light Beige",
     "color": "#ded5cf",
     "type": "foundation",
     "finish": "matte",
-    "status": "good",
-    "notes": "SO GOOD! Tad too orange? Try Vanilla or Warm Nude, as they should be lighter."
+    "status": "bad",
+    "notes": "GREAT finish, shade too orange. Try Vanilla or Warm Nude, as they should be lighter."
   },
   {
-    "id": 63,
+    "id": 70,
     "brand": "Too Faced",
     "product": "Born This Way Ethereal Light Illuminating Smoothing",
     "shade": "Graham Cracker",
@@ -693,7 +770,7 @@ let foundationsData = [
     "notes": "Too pale & yellow: gave to Coralie."
   },
   {
-    "id": 64,
+    "id": 71,
     "brand": "Too Faced",
     "product": "Born This Way Super Coverage Multi-Use Sculpting",
     "shade": "Almond",
@@ -704,7 +781,7 @@ let foundationsData = [
     "notes": "Too yellow! Mix with other concealers to make it work."
   },
   {
-    "id": 65,
+    "id": 72,
     "brand": "Urban Decay",
     "product": "Stay Naked The Fix Powder",
     "shade": "40NN",
@@ -715,18 +792,29 @@ let foundationsData = [
     "notes": "Velvet-matte, full coverage. Great summer shade; too dark for winter."
   },
   {
-    "id": 66,
+    "id": 73,
     "brand": "Wander Beauty",
     "product": "Nude Illusion",
     "shade": "Light Medium",
     "color": "#e2d3ca",
     "type": "foundation",
     "finish": "liquid",
-    "status": "good",
-    "notes": "Oxidizes a little; super smooth application! Want to try again!"
+    "status": "bad",
+    "notes": "Shade oxidizes, but lovely finish! Super smooth application! Sadly discontinued."
   },
   {
-    "id": 67,
+    "id": 74,
+    "brand": "Wet n Wild",
+    "product": "Bare Focus Tinted Hydrator",
+    "shade": "Light Medium",
+    "color": "#dfd5ce",
+    "type": "foundation",
+    "finish": "matte",
+    "status": "bad",
+    "notes": "Dries too dark."
+  },
+  {
+    "id": 75,
     "brand": "Wet n Wild",
     "product": "Photo Focus Dewy",
     "shade": "Bronze Beige",
@@ -737,7 +825,7 @@ let foundationsData = [
     "notes": "Stinks like paint! Almost perfect but oxidizes a tad too orange."
   },
   {
-    "id": 68,
+    "id": 76,
     "brand": "Wet n Wild",
     "product": "Photo Focus Dewy",
     "shade": "Nude Ivory",
