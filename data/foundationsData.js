@@ -6,7 +6,8 @@ let foundationsData = [
     "shade": "20 Rose Beige",
     "color": "#dbd0b8",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Sheer, streaky formula"
   },
@@ -17,7 +18,8 @@ let foundationsData = [
     "shade": "32 Nude Beige",
     "color": "#cebeb1",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Too dark"
   },
@@ -28,7 +30,8 @@ let foundationsData = [
     "shade": "500 Sugar Cookie",
     "color": "#e5d6c6",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Zero coverage. No positive effect on skin."
   },
@@ -39,7 +42,8 @@ let foundationsData = [
     "shade": "M150 Buff Beige",
     "color": "#d1c6a8",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Dries too dark; emphasizes dryness"
   },
@@ -50,6 +54,7 @@ let foundationsData = [
     "shade": "114 Light",
     "color": "#dbd2cc",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 0.96 (indistinguishable)."
@@ -61,7 +66,8 @@ let foundationsData = [
     "shade": "Porcelain",
     "color": "#ebe3e0",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": ""
   },
@@ -72,7 +78,8 @@ let foundationsData = [
     "shade": "Light 210N",
     "color": "#ded7ce",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Too orange"
   },
@@ -83,7 +90,8 @@ let foundationsData = [
     "shade": "Light 280N",
     "color": "#dfdacd",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Too dark"
   },
@@ -94,6 +102,7 @@ let foundationsData = [
     "shade": "21 Light Neutral",
     "color": "#d9cbba",
     "type": "foundation",
+    "form": "",
     "finish": "satin",
     "status": "bad",
     "notes": "Dries too peachy; no shades match me"
@@ -105,6 +114,7 @@ let foundationsData = [
     "shade": "20 Nude Beige",
     "color": "#dbc4b8",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "good",
     "notes": "Too pale for summer?"
@@ -116,6 +126,7 @@ let foundationsData = [
     "shade": "1N3 Creamy Vanilla",
     "color": "#e5d9d2",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Very drying. Shade is decent but tad dark. Smells rancid."
@@ -127,6 +138,7 @@ let foundationsData = [
     "shade": "1N1 Ivory Nude",
     "color": "#e8d5cf",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Too pale, even in winter!"
@@ -138,6 +150,7 @@ let foundationsData = [
     "shade": "1N2 Ecru",
     "color": "#e4ded3",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "good",
     "notes": "Good for winter but tad too light for summer. I can make it work though, as it does oxidize."
@@ -149,6 +162,7 @@ let foundationsData = [
     "shade": "190",
     "color": "#b5a892",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 0.61 (indistinguishable)."
@@ -160,6 +174,7 @@ let foundationsData = [
     "shade": "Buff",
     "color": "#d2c7a7",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 0.83 (indistinguishable)."
@@ -171,6 +186,7 @@ let foundationsData = [
     "shade": "350G",
     "color": "#cebdab",
     "type": "foundation",
+    "form": "stick",
     "finish": "natural",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 0.51 (indistinguishable)."
@@ -182,7 +198,8 @@ let foundationsData = [
     "shade": "Custard",
     "color": "#cec4ab",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 1.06 (very close)."
   },
@@ -193,7 +210,8 @@ let foundationsData = [
     "shade": "015 Light",
     "color": "#e0d5bd",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Too light, too yellow, looks \"off\""
   },
@@ -204,7 +222,8 @@ let foundationsData = [
     "shade": "027 Medium",
     "color": "#d8ceb1",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": "Great summer shade, can only wear when tan; can go on too thick"
   },
@@ -215,7 +234,8 @@ let foundationsData = [
     "shade": "48 Light",
     "color": "#bfaca1",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": "Perfect shade; texture too thick"
   },
@@ -226,7 +246,8 @@ let foundationsData = [
     "shade": "410 Ivory",
     "color": "#e2d8ca",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Pale and peachy. Does oxidize enough to look decent, but the peachiness makes it a no."
   },
@@ -237,7 +258,8 @@ let foundationsData = [
     "shade": "415 Rose Ivory",
     "color": "#e3cebf",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Too pink"
   },
@@ -248,7 +270,8 @@ let foundationsData = [
     "shade": "420 True Beige",
     "color": "#ddd4c0",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Too olive"
   },
@@ -259,7 +282,8 @@ let foundationsData = [
     "shade": "425 Linen",
     "color": "#d9d1bf",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "untested",
     "notes": ""
   },
@@ -270,7 +294,8 @@ let foundationsData = [
     "shade": "130 True Beige",
     "color": "#d6c7bd",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "good",
     "notes": "So far, so good! Less yellow than 120 Vanilla"
   },
@@ -281,6 +306,7 @@ let foundationsData = [
     "shade": "202 Creamy Natural",
     "color": "#e8d7cf",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "good",
     "notes": "Perfect shade, very little oxidation. Thinner consistency and less coverage than Pro Matte, but finish is gorgeous."
@@ -292,6 +318,7 @@ let foundationsData = [
     "shade": "101.5 Ivory Buff",
     "color": "#e4dcd2",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "good",
     "notes": "Near perfect, but oxidizes. Can't use in winter."
@@ -303,6 +330,7 @@ let foundationsData = [
     "shade": "102 Shell Beige",
     "color": "#e5dbd1",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Too pink"
@@ -314,6 +342,7 @@ let foundationsData = [
     "shade": "102.5 Natural Rose",
     "color": "#e5ddd2",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Too yellow after oxidizing"
@@ -325,6 +354,7 @@ let foundationsData = [
     "shade": "103 Natural Buff",
     "color": "#e2d8d0",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Too orange"
@@ -336,6 +366,7 @@ let foundationsData = [
     "shade": "104.5 Nude Buff",
     "color": "#e5d8cd",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Too dark"
@@ -347,7 +378,8 @@ let foundationsData = [
     "shade": "2N Vanilla",
     "color": "#e1d4c5",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": "Good shade. Need to try again to compare the finish and coverage against Pro Glow."
   },
@@ -358,7 +390,8 @@ let foundationsData = [
     "shade": "W3 Nude Beige",
     "color": "#cdc4ad",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "untested",
     "notes": ""
   },
@@ -369,7 +402,8 @@ let foundationsData = [
     "shade": "P8.5",
     "color": "#d0c4a9",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "good",
     "notes": "One of my best powder foundation matches! Discontinued."
   },
@@ -380,6 +414,7 @@ let foundationsData = [
     "shade": "Brightener",
     "color": "#e6c7c8",
     "type": "concealer",
+    "form": "",
     "finish": "matte",
     "status": "good",
     "notes": "Great brightening effect and coverage!"
@@ -391,6 +426,7 @@ let foundationsData = [
     "shade": "Light Honey",
     "color": "#e0d3cd",
     "type": "concealer",
+    "form": "",
     "finish": "matte",
     "status": "good",
     "notes": "Great match and coverage!"
@@ -402,6 +438,7 @@ let foundationsData = [
     "shade": "120 Classic Ivory",
     "color": "#e1c6bc",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "bad",
     "notes": "Smooth, medium coverage, slightly too dark and peachy. Try mixing with 118?"
@@ -413,6 +450,7 @@ let foundationsData = [
     "shade": "118 Light Beige",
     "color": "#ddcec5",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Smooth, medium coverage, a little too \"green/olive\" for me. Try mixing with 120?"
@@ -424,7 +462,8 @@ let foundationsData = [
     "shade": "128 Warm Nude",
     "color": "#d6c7bd",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Too warm/orange"
   },
@@ -435,6 +474,7 @@ let foundationsData = [
     "shade": "20 Neutral",
     "color": "#dcc6b2",
     "type": "foundation",
+    "form": "",
     "finish": "satin",
     "status": "bad",
     "notes": "Creamy, decent shade. Not enough coverage considering it's in stick form."
@@ -446,7 +486,8 @@ let foundationsData = [
     "shade": "118",
     "color": "#ddd0c5",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": "Near-perfect but oxidizes slightly."
   },
@@ -457,7 +498,8 @@ let foundationsData = [
     "shade": "118",
     "color": "#ddcec5",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Made me look chalky yellow and flat."
   },
@@ -468,6 +510,7 @@ let foundationsData = [
     "shade": "Natural Beige",
     "color": "#cfc5aa",
     "type": "foundation",
+    "form": "",
     "finish": "satin",
     "status": "untested",
     "notes": ""
@@ -479,6 +522,7 @@ let foundationsData = [
     "shade": "Mont Blanc (Light 2)",
     "color": "#e3d7c9",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "bad",
     "notes": "Too light and cool"
@@ -490,6 +534,7 @@ let foundationsData = [
     "shade": "Mont Blanc (Light 2)",
     "color": "#e2d7cb",
     "type": "foundation",
+    "form": "",
     "finish": "satin",
     "status": "bad",
     "notes": "Too light and cool"
@@ -501,6 +546,7 @@ let foundationsData = [
     "shade": "Deauville",
     "color": "#d4c1a5",
     "type": "foundation",
+    "form": "",
     "finish": "satin",
     "status": "good",
     "notes": "Great match! Full coverage!"
@@ -512,6 +558,7 @@ let foundationsData = [
     "shade": "Punjab (Medium 1)",
     "color": "#dcc8bc",
     "type": "foundation",
+    "form": "",
     "finish": "satin",
     "status": "bad",
     "notes": "Too dark!"
@@ -523,7 +570,8 @@ let foundationsData = [
     "shade": "3 Vanilla",
     "color": "#e2dbd0",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Tad too light for undereyes"
   },
@@ -534,7 +582,8 @@ let foundationsData = [
     "shade": "4 Beige",
     "color": "#e3dacf",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "untested",
     "notes": "Near perfect!"
   },
@@ -545,7 +594,8 @@ let foundationsData = [
     "shade": "06 Light",
     "color": "#efe6dc",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Too pale, but texture is light and coverage seems like it could be nice."
   },
@@ -556,7 +606,8 @@ let foundationsData = [
     "shade": "08 Vanilla",
     "color": "#dcd1cb",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": ""
   },
@@ -567,7 +618,8 @@ let foundationsData = [
     "shade": "09 Light Nude",
     "color": "#e2d1c5",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Correct depth, but too saturated/vivid yellow. Returned."
   },
@@ -578,7 +630,8 @@ let foundationsData = [
     "shade": "11 Classic Ivory",
     "color": "#e2d5c1",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": ""
   },
@@ -589,6 +642,7 @@ let foundationsData = [
     "shade": "0.2 Pink",
     "color": "#e4c9cf",
     "type": "concealer",
+    "form": "stick",
     "finish": "satin",
     "status": "good",
     "notes": "Creamy, high coverage. Wouldn't use every day because it's very PINK."
@@ -600,7 +654,8 @@ let foundationsData = [
     "shade": "11 Neutral Beige",
     "color": "#ddc9b8",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": "Decent coverage after 2 layers. Shade is just too yellow for undereyes."
   },
@@ -611,7 +666,8 @@ let foundationsData = [
     "shade": "31CL Cool Light",
     "color": "#d2bdac",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 0.86 (indistinguishable)."
   },
@@ -622,7 +678,8 @@ let foundationsData = [
     "shade": "Light/Medium",
     "color": "#dac5a8",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Good coverage, good shade despite terrible shade range. Returned this ONLY due to it having a high metallic finish!"
   },
@@ -633,6 +690,7 @@ let foundationsData = [
     "shade": "180 Sand Beige",
     "color": "#dfd5cd",
     "type": "foundation",
+    "form": "",
     "finish": "natural",
     "status": "good",
     "notes": "Great for summer. 150 Buff may be better for winter."
@@ -644,6 +702,7 @@ let foundationsData = [
     "shade": "150 Buff",
     "color": "#cfbeaa",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Way too drying. Switching to Normal/Dry formula."
@@ -655,6 +714,7 @@ let foundationsData = [
     "shade": "200 Sand Beige",
     "color": "#e7ddcf",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "good",
     "notes": "Great coverage. Summer shade."
@@ -666,6 +726,7 @@ let foundationsData = [
     "shade": "220 Nude",
     "color": "#d7d2c6",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "good",
     "notes": "Great coverage. Winter shade."
@@ -677,7 +738,8 @@ let foundationsData = [
     "shade": "030 Light",
     "color": "#e4d6ca",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Loved the coverage but realized it dried very cakey. Shade too pale."
   },
@@ -688,7 +750,8 @@ let foundationsData = [
     "shade": "040 Ivory",
     "color": "#e8dad0",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Shade too pale. Can't remember if this was darker or lighter than 030?"
   },
@@ -699,7 +762,8 @@ let foundationsData = [
     "shade": "050 Sand",
     "color": "#ddc8ac",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Shade nearly perfect, but dried very cakey."
   },
@@ -710,7 +774,8 @@ let foundationsData = [
     "shade": "15 Fair",
     "color": "#dfcabf",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "bad",
     "notes": "Used to love this but it's no longer smoothing."
   },
@@ -721,7 +786,8 @@ let foundationsData = [
     "shade": "150 Lace",
     "color": "#cdc1ac",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "untested",
     "notes": "One shade lighter than 160 Shell?"
   },
@@ -732,7 +798,8 @@ let foundationsData = [
     "shade": "160 Shell",
     "color": "#cdb19d",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "untested",
     "notes": "Shade finder match for NARS Deauville, ΔE 1.09 (very close)."
   },
@@ -743,6 +810,7 @@ let foundationsData = [
     "shade": "1.1",
     "color": "#e2dad4",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "good",
     "notes": "Great match! Medium, buildable coverage. Hydrating and smooths the skin texture."
@@ -754,7 +822,8 @@ let foundationsData = [
     "shade": "02W",
     "color": "#e0d8d1",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "good",
     "notes": "Great match! May be the closest to my skintone? Light-to-medium, buildable coverage."
   },
@@ -765,6 +834,7 @@ let foundationsData = [
     "shade": "2.0 Buff",
     "color": "#e3ddcf",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "good",
     "notes": "Great match! Could try 1.5 Cream for a rosier shade? Formula a little sheer."
@@ -776,6 +846,7 @@ let foundationsData = [
     "shade": "Light Beige",
     "color": "#ded5cf",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "GREAT finish, shade too orange. Try Vanilla or Warm Nude, as they should be lighter."
@@ -787,7 +858,8 @@ let foundationsData = [
     "shade": "Graham Cracker",
     "color": "#e9e4d8",
     "type": "concealer",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Too pale & yellow: gave to Coralie."
   },
@@ -798,6 +870,7 @@ let foundationsData = [
     "shade": "Almond",
     "color": "#cec1ab",
     "type": "concealer",
+    "form": "",
     "finish": "satin",
     "status": "bad",
     "notes": "Too yellow! Mix with other concealers to make it work."
@@ -809,7 +882,8 @@ let foundationsData = [
     "shade": "40NN",
     "color": "#cdb5a2",
     "type": "foundation",
-    "finish": "powder",
+    "form": "powder",
+    "finish": "",
     "status": "good",
     "notes": "Velvet-matte, full coverage. Great summer shade; too dark for winter."
   },
@@ -820,7 +894,8 @@ let foundationsData = [
     "shade": "Light Medium",
     "color": "#e2d3ca",
     "type": "foundation",
-    "finish": "liquid",
+    "form": "liquid",
+    "finish": "",
     "status": "bad",
     "notes": "Shade oxidizes, but lovely finish! Super smooth application! Sadly discontinued."
   },
@@ -831,6 +906,7 @@ let foundationsData = [
     "shade": "Light Medium",
     "color": "#dfd5ce",
     "type": "foundation",
+    "form": "",
     "finish": "matte",
     "status": "bad",
     "notes": "Dries too dark."
@@ -842,6 +918,7 @@ let foundationsData = [
     "shade": "Bronze Beige",
     "color": "#d2c1a7",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "bad",
     "notes": "Stinks like paint! Almost perfect but oxidizes a tad too orange."
@@ -853,6 +930,7 @@ let foundationsData = [
     "shade": "Nude Ivory",
     "color": "#efe8dc",
     "type": "foundation",
+    "form": "",
     "finish": "dewy",
     "status": "bad",
     "notes": "Stinks like paint! Too pale and pink."
