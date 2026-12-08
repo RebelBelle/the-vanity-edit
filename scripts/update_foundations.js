@@ -3,15 +3,65 @@ const fs = require('fs');
 const path = require('path');
 
 const DATA_FILE = path.resolve(__dirname, '..', 'data', 'foundationsData.js');
-const text = fs.readFileSync(DATA_FILE, 'utf8');
-const re = /let\s+foundationsData\s*=\s*(\[[\s\S]*?\])\s*;/s;
-const m = re.exec(text);
-if (!m) {
-  console.error('foundationsData block not found in data/foundationsData.js');
-  process.exit(1);
+const FIELD_ORDER = ['id', 'brand', 'product', 'shade', 'color', 'type', 'finish', 'status', 'notes'];
+
+function orderedKeys(item) {
+  const keys = Object.keys(item);
+  return [
+    ...FIELD_ORDER.filter(key => keys.includes(key)),
+    ...keys.filter(key => !FIELD_ORDER.includes(key)).sort()
+  ];
 }
 
-let arr = JSON.parse(m[1]);
+function normalizeFieldOrder(item) {
+  const fields = orderedKeys(item).map(key => [key, item[key]]);
+  Object.keys(item).forEach(key => delete item[key]);
+  Object.assign(item, Object.fromEntries(fields));
+}
+
+function stripTrailingCommas(source) {
+  let result = '';
+  let inString = false;
+  let escaped = false;
+
+  for (let i = 0; i < source.length; i++) {
+    const char = source[i];
+    if (inString) {
+      result += char;
+      if (escaped) escaped = false;
+      else if (char === '\\') escaped = true;
+      else if (char === '"') inString = false;
+      continue;
+    }
+
+    if (char === '"') {
+      inString = true;
+      result += char;
+    } else if (char === ',') {
+      let next = i + 1;
+      while (/\s/.test(source[next] || '')) next++;
+      if (source[next] !== '}' && source[next] !== ']') result += char;
+    } else {
+      result += char;
+    }
+  }
+
+  return result;
+}
+
+function readData() {
+  const text = fs.readFileSync(DATA_FILE, 'utf8');
+  const match = /let\s+foundationsData\s*=\s*(\[[\s\S]*?\])\s*;/s.exec(text);
+  if (!match) throw new Error('foundationsData array not found in data/foundationsData.js');
+
+  try {
+    const items = JSON.parse(stripTrailingCommas(match[1]));
+    if (!Array.isArray(items)) throw new Error('data value is not an array');
+    return { text, match, items };
+  } catch (error) {
+    throw new Error(`Could not parse data/foundationsData.js: ${error.message}`);
+  }
+}
 
 // --- Color swatch generation helpers ---
 function hashString(str) {
@@ -91,17 +141,6 @@ function generateSwatch(item) {
   return hslToHex(hue, sat, light);
 }
 
-// Simple argv parsing for flags: --add='JSON'  --addFile=path --sort --dry-run
-const argv = process.argv.slice(2);
-const opts = {};
-argv.forEach(a => {
-  if (a.startsWith('--add=')) opts.add = a.slice(6);
-  else if (a.startsWith('--addFile=')) opts.addFile = a.slice(10);
-  else if (a === '--sort') opts.sort = true;
-  else if (a === '--dry-run') opts.dry = true;
-  else if (a === '--regen-all') opts.regenAll = true;
-});
-
 function shadeKey(s = '') {
   const str = String(s).trim().toLowerCase();
   const m = str.match(/^(\d+)/);
@@ -125,60 +164,170 @@ function compareItems(a, b) {
   return sa.s.localeCompare(sb.s);
 }
 
-let changed = false;
-if (opts.addFile) {
-  const p = path.resolve(opts.addFile);
-  const raw = fs.readFileSync(p, 'utf8');
-  const obj = JSON.parse(raw);
-  arr.push(obj);
-  changed = true;
-}
-if (opts.add) {
-  const obj = JSON.parse(opts.add);
-  arr.push(obj);
-  changed = true;
-}
-if (opts.sort) {
-  arr.sort(compareItems);
-  changed = true;
+function parseOptions(args) {
+  const options = {};
+  for (const arg of args) {
+    if (arg.startsWith('--add=')) options.add = arg.slice(6);
+    else if (arg.startsWith('--addFile=')) options.addFile = arg.slice(10);
+    else if (arg === '--sort') options.sort = true;
+    else if (arg === '--dry-run') options.dryRun = true;
+    else if (arg === '--regen-all') options.regenAll = true;
+    else if (arg === '--check') options.check = true;
+    else throw new Error(`Unknown option: ${arg}`);
+  }
+  return options;
 }
 
-// Always sort when new items are added so the data stays alphabetized
-if (opts.addFile || opts.add) {
-  arr.sort(compareItems);
-  changed = true;
-}
+function validateData(items, { requireSorted = false, requireSequentialIds = false } = {}) {
+  const issues = [];
+  const ids = new Set();
+  const validHex = /^#[\da-f]{6}$/i;
+  const requiredFields = ['brand', 'product', 'shade', 'type', 'finish', 'status'];
 
-if (changed) {
-  // renumber ids
-  arr.forEach((it, i) => { it.id = i + 1; });
-
-  // Generate missing swatches for foundations
-  arr.forEach(it => {
-    // If regen-all requested, overwrite all colors for any item type
-    if (opts.regenAll) {
-      it.color = generateSwatch(it);
+  items.forEach((item, index) => {
+    const label = `Entry ${index + 1}`;
+    if (!item || typeof item !== 'object' || Array.isArray(item)) {
+      issues.push(`${label} must be an object.`);
       return;
     }
-    if (it.type === 'foundation' && (!it.color || String(it.color).trim() === '' || it.color === null)) {
-      it.color = generateSwatch(it);
+
+    for (const field of requiredFields) {
+      if (typeof item[field] !== 'string' || item[field].trim() === '') {
+        issues.push(`${label} is missing a valid "${field}".`);
+      }
+    }
+
+    if (!Number.isInteger(item.id) || ids.has(item.id)) {
+      issues.push(`${label} has a missing, invalid, or duplicate id.`);
+    }
+    ids.add(item.id);
+
+    const keys = Object.keys(item);
+    const expectedKeys = orderedKeys(item);
+    if (keys.some((key, keyIndex) => key !== expectedKeys[keyIndex])) {
+      issues.push(`${label} has inconsistent field order.`);
+    }
+
+    if (item.color && !validHex.test(item.color)) {
+      issues.push(`${label} has an invalid hex color: ${item.color}.`);
+    } else if (item.type === 'foundation' && !validHex.test(item.color || '')) {
+      issues.push(`${label} is missing a valid foundation color.`);
+    }
+
+    if (requireSequentialIds && item.id !== index + 1) {
+      issues.push(`${label} should have id ${index + 1}, not ${item.id}.`);
+    }
+    if (requireSorted && index > 0 && compareItems(items[index - 1], item) > 0) {
+      issues.push(`${label} is out of order.`);
     }
   });
 
-  const formatted = JSON.stringify(arr, null, 2);
-  const arrayStart = text.indexOf(m[1], m.index);
-  const arrayEnd = arrayStart + m[1].length;
-  const out = text.slice(0, arrayStart) + formatted + text.slice(arrayEnd);
-  if (opts.dry) {
-    console.log(out);
-  } else {
-    fs.writeFileSync(DATA_FILE, out, 'utf8');
-    console.log('wrote', DATA_FILE, 'entries=', arr.length);
+  return issues;
+}
+
+function printUsage() {
+  console.log('Usage: node scripts/update_foundations.js [--sort] [--add=JSON | --addFile=path] [--regen-all] [--dry-run]');
+  console.log('       node scripts/update_foundations.js --check');
+}
+
+function main() {
+  const options = parseOptions(process.argv.slice(2));
+  const isUpdate = options.sort || options.add || options.addFile || options.regenAll;
+  if (options.check && (isUpdate || options.dryRun)) {
+    throw new Error('--check cannot be combined with update options.');
   }
-} else {
-  console.log('Usage: node update_foundations.js [--add=JSON] [--addFile=path] [--sort] [--dry-run]');
-  console.log('--add: provide a JSON object literal for the entry (quote it)');
-  console.log('--addFile: path to a JSON file containing the entry');
-  console.log('--sort: sort array by brand/product/shade');
-  console.log('--dry-run: print output instead of writing');
+
+  const { text, match, items } = readData();
+  if (options.check) {
+    const issues = validateData(items, { requireSorted: true, requireSequentialIds: true });
+    if (issues.length) throw new Error(issues.join('\n'));
+    console.log(`Data OK: ${items.length} entries.`);
+    return;
+  }
+
+  if (!isUpdate) {
+    printUsage();
+    return;
+  }
+
+  const original = new Map(items.map(item => [item, {
+    id: item.id,
+    color: item.color,
+    keys: Object.keys(item)
+  }]));
+  if (options.addFile) {
+    const addPath = path.resolve(options.addFile);
+    const item = JSON.parse(stripTrailingCommas(fs.readFileSync(addPath, 'utf8')));
+    if (!item || typeof item !== 'object' || Array.isArray(item)) {
+      throw new Error('--addFile must contain one JSON object.');
+    }
+    items.push(item);
+  }
+  if (options.add) {
+    const item = JSON.parse(stripTrailingCommas(options.add));
+    if (!item || typeof item !== 'object' || Array.isArray(item)) {
+      throw new Error('--add must contain one JSON object.');
+    }
+    items.push(item);
+  }
+
+  const shouldSort = options.sort || options.add || options.addFile;
+  if (shouldSort) {
+    items.sort(compareItems);
+    items.forEach((item, index) => { item.id = index + 1; });
+  }
+
+  items.forEach(item => {
+    if (options.regenAll) {
+      item.color = generateSwatch(item);
+    } else if (item.type === 'foundation' && (!item.color || !String(item.color).trim())) {
+      item.color = generateSwatch(item);
+    }
+    normalizeFieldOrder(item);
+  });
+
+  const issues = validateData(items, {
+    requireSorted: shouldSort,
+    requireSequentialIds: shouldSort
+  });
+  if (issues.length) throw new Error(issues.join('\n'));
+
+  const updatedArray = JSON.stringify(items, null, 2);
+  const arrayStart = match.index + match[0].indexOf(match[1]);
+  const output = text.slice(0, arrayStart) + updatedArray + text.slice(arrayStart + match[1].length);
+  const changes = [];
+
+  for (const item of items) {
+    const before = original.get(item);
+    if (!before) {
+      changes.push(`Added ${item.brand} - ${item.product} - ${item.shade} (id ${item.id}, ${item.color || 'no color'}).`);
+      continue;
+    }
+    if (before.id !== item.id) {
+      changes.push(`${item.brand} - ${item.product} - ${item.shade}: id ${before.id} -> ${item.id}.`);
+    }
+    if (before.color !== item.color) {
+      changes.push(`${item.brand} - ${item.product} - ${item.shade}: color ${before.color || '(blank)'} -> ${item.color}.`);
+    }
+    if (before.keys.join(',') !== Object.keys(item).join(',')) {
+      changes.push(`${item.brand} - ${item.product} - ${item.shade}: normalized field order.`);
+    }
+  }
+
+  if (options.dryRun) {
+    console.log(output === text ? 'Dry run: no file changes.' : `Dry run: would update ${items.length} entries.`);
+    changes.forEach(change => console.log(`- ${change}`));
+  } else if (output !== text) {
+    fs.writeFileSync(DATA_FILE, output, 'utf8');
+    console.log(`Updated ${DATA_FILE}: ${items.length} entries.`);
+  } else {
+    console.log(`No changes needed: ${items.length} entries.`);
+  }
+}
+
+try {
+  main();
+} catch (error) {
+  console.error(error.message);
+  process.exitCode = 1;
 }
