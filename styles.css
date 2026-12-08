@@ -34,9 +34,11 @@
     --role-scrim:       oklch(0% 0 0 / 0.5);
 
     /* ---------- Features ---------- */
-    --status-good-bg:       var(--p-blush);       /* Holy Grail */
-    --status-good-text:     var(--p-espresso);
-    --status-good-mark:     var(--p-champagne-deep);
+    --status-holy-grail-bg:   var(--p-blush);
+    --status-holy-grail-text: var(--p-espresso);
+    --status-holy-grail-mark: var(--p-champagne-deep);
+    --status-good-text:       var(--p-champagne-deep);
+    --status-good-line:       var(--p-champagne-deep);
     --status-bad-text:      var(--p-graphite);    /* Pass */
     --status-bad-line:      var(--p-hairline);
     --status-untested-text: var(--p-graphite);    /* To swatch */
@@ -479,8 +481,10 @@ body {
     line-height: 1;
 }
 .badge-mark { letter-spacing: 0; }
-.badge.good { background: var(--status-good-bg); color: var(--status-good-text); }
-.badge.good .badge-mark { color: var(--status-good-mark); font-size: 0.8rem; }
+.badge.holy-grail { background: var(--status-holy-grail-bg); color: var(--status-holy-grail-text); }
+.badge.holy-grail .badge-mark { color: var(--status-holy-grail-mark); font-size: 0.8rem; }
+.badge.good { color: var(--status-good-text); box-shadow: inset 0 0 0 1px var(--status-good-line); }
+.badge.good .badge-mark { font-size: 0.8rem; }
 .badge.bad { color: var(--status-bad-text); box-shadow: inset 0 0 0 1px var(--status-bad-line); }
 .badge.bad .badge-mark { width: 0.7rem; height: 1px; background: currentColor; }
 .badge.untested { color: var(--status-untested-text); border: 1px dashed var(--status-untested-line); }

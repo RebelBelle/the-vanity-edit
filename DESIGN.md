@@ -33,7 +33,8 @@ No CSS framework: `styles.css` carries a small reset, and all tokens live in its
 
 ### Status (features)
 Status uses both a label and a mark, never color alone.
-- **Holy Grail** (`good`): blush tag, espresso text, champagne-deep ✦ mark
+- **Holy Grail** (`holy-grail`): blush tag, espresso text, champagne-deep ✦ mark
+- **Good** (`good`): champagne-deep outlined tag with a ✓ mark
 - **Pass** (`bad`): hairline outline, graphite text, short dash mark
 - **To swatch** (`untested`): dashed outline, graphite text, ○ mark
 

@@ -4,6 +4,7 @@ const path = require('path');
 
 const DATA_FILE = path.resolve(__dirname, '..', 'data', 'foundationsData.js');
 const FIELD_ORDER = ['id', 'brand', 'product', 'shade', 'color', 'type', 'form', 'finish', 'status', 'notes'];
+const VALID_STATUSES = new Set(['holy-grail', 'good', 'bad', 'untested']);
 
 function orderedKeys(item) {
   const keys = Object.keys(item);
@@ -195,6 +196,9 @@ function validateData(items, { requireSorted = false, requireSequentialIds = fal
       if (typeof item[field] !== 'string' || (field !== 'form' && field !== 'finish' && item[field].trim() === '')) {
         issues.push(`${label} is missing a valid "${field}".`);
       }
+    }
+    if (!VALID_STATUSES.has(item.status)) {
+      issues.push(`${label} has an invalid status: ${item.status}.`);
     }
     if (['liquid', 'powder'].includes(String(item.finish).toLowerCase())) {
       issues.push(`${label} has "${item.finish}" in finish; record it as form instead.`);
