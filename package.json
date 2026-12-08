@@ -1,0 +1,9 @@
+{
+  "name": "the-vanity-edit",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 5173",
+    "data:update": "node scripts/update_foundations.js --sort",
+    "data:check": "node scripts/update_foundations.js --check"
+  }
+}
