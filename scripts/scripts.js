@@ -80,7 +80,8 @@ function filterResults() {
 }
 
 function getStatusBadgeHTML(status) {
-    if (status === 'good') return '<span class="badge good"><span class="badge-mark" aria-hidden="true">✦</span>Holy Grail</span>';
+    if (status === 'holy-grail') return '<span class="badge holy-grail"><span class="badge-mark" aria-hidden="true">✦</span>Holy Grail</span>';
+    if (status === 'good') return '<span class="badge good"><span class="badge-mark" aria-hidden="true">✓</span>Good</span>';
     if (status === 'bad') return '<span class="badge bad"><span class="badge-mark" aria-hidden="true"></span>Pass</span>';
     if (status === 'untested') return '<span class="badge untested"><span class="badge-mark" aria-hidden="true">○</span>To swatch</span>';
     return '';
@@ -258,10 +259,13 @@ function openModal(foundation) {
     document.getElementById('modal-type').textContent = formatFacetValue(foundation.type);
     document.getElementById('modal-form').textContent = formatFacetValue(foundation.form) || 'Not recorded';
     document.getElementById('modal-finish').textContent = formatFacetValue(foundation.finish) || 'Not recorded';
-    document.getElementById('modal-status').textContent = 
-        foundation.status === 'good' ? 'Holy Grail' : 
-        foundation.status === 'bad' ? 'Pass' : 
-        'To swatch';
+    const statusLabels = {
+        'holy-grail': 'Holy Grail',
+        good: 'Good',
+        bad: 'Pass',
+        untested: 'To swatch',
+    };
+    document.getElementById('modal-status').textContent = statusLabels[foundation.status] || 'Unknown';
     
     const notesElement = document.getElementById('modal-notes');
     if (foundation.notes) {

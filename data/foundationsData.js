@@ -68,7 +68,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": ""
   },
   {
@@ -116,7 +116,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "matte",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Too pale for summer?"
   },
   {
@@ -152,7 +152,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "matte",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Good for winter but tad too light for summer. I can make it work though, as it does oxidize."
   },
   {
@@ -224,7 +224,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great summer shade, can only wear when tan; can go on too thick"
   },
   {
@@ -236,7 +236,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Perfect shade; texture too thick"
   },
   {
@@ -296,7 +296,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "powder",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "So far, so good! Less yellow than 120 Vanilla"
   },
   {
@@ -308,7 +308,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "dewy",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Perfect shade, very little oxidation. Thinner consistency and less coverage than Pro Matte, but finish is gorgeous."
   },
   {
@@ -320,7 +320,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "matte",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Near perfect, but oxidizes. Can't use in winter."
   },
   {
@@ -380,7 +380,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Good shade. Need to try again to compare the finish and coverage against Pro Glow."
   },
   {
@@ -404,7 +404,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "powder",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "One of my best powder foundation matches! Discontinued."
   },
   {
@@ -416,7 +416,7 @@ let foundationsData = [
     "type": "concealer",
     "form": "",
     "finish": "matte",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great brightening effect and coverage!"
   },
   {
@@ -428,7 +428,7 @@ let foundationsData = [
     "type": "concealer",
     "form": "",
     "finish": "matte",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great match and coverage!"
   },
   {
@@ -488,7 +488,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Near-perfect but oxidizes slightly."
   },
   {
@@ -548,7 +548,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "satin",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great match! Full coverage!"
   },
   {
@@ -632,7 +632,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": ""
   },
   {
@@ -644,7 +644,7 @@ let foundationsData = [
     "type": "concealer",
     "form": "stick",
     "finish": "satin",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Creamy, high coverage. Wouldn't use every day because it's very PINK."
   },
   {
@@ -656,7 +656,7 @@ let foundationsData = [
     "type": "concealer",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Decent coverage after 2 layers. Shade is just too yellow for undereyes."
   },
   {
@@ -692,7 +692,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "natural",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great for summer. 150 Buff may be better for winter."
   },
   {
@@ -716,7 +716,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "dewy",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great coverage. Summer shade."
   },
   {
@@ -728,7 +728,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "dewy",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great coverage. Winter shade."
   },
   {
@@ -788,8 +788,8 @@ let foundationsData = [
     "type": "foundation",
     "form": "powder",
     "finish": "",
-    "status": "untested",
-    "notes": "One shade lighter than 160 Shell?"
+    "status": "bad",
+    "notes": "Depth is good, but too yellow. Finish is too powdery and accentuates texture."
   },
   {
     "id": 67,
@@ -812,7 +812,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "dewy",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great match! Medium, buildable coverage. Hydrating and smooths the skin texture."
   },
   {
@@ -824,7 +824,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "liquid",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great match! May be the closest to my skintone? Light-to-medium, buildable coverage."
   },
   {
@@ -836,7 +836,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "",
     "finish": "matte",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Great match! Could try 1.5 Cream for a rosier shade? Formula a little sheer."
   },
   {
@@ -884,7 +884,7 @@ let foundationsData = [
     "type": "foundation",
     "form": "powder",
     "finish": "",
-    "status": "good",
+    "status": "holy-grail",
     "notes": "Velvet-matte, full coverage. Great summer shade; too dark for winter."
   },
   {
