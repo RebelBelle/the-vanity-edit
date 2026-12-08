@@ -10,7 +10,7 @@ Personal beauty & skincare tracker for makeup foundation enthusiasts. Single use
 A web-based database and search interface to catalog makeup foundation products, shades, and undertones. Users need to quickly find and track foundation effectiveness across brands, finishes, and undertones.
 
 Key workflows:
-- **Search & filter** foundations by brand, product name, shade, finish (liquid/powder), and status (Holy Grail / Pass / To swatch)
+- **Search & filter** by product type (foundation/concealer), form (liquid/powder/stick), actual finish (matte/dewy/satin/natural), brand, shade, and status (Holy Grail / Pass / To swatch)
 - **Toggle views** between list and grid layouts for browsing
 - **Track status** for each foundation: Holy Grail (works), Pass (doesn't), or To swatch (not tested yet)
 - **Reference swatches** with deterministic hex codes generated from shade characteristics

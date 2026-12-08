@@ -1,6 +1,7 @@
 const filterIds = {
     search: 'filter-search',
     type: 'filter-type',
+    form: 'filter-form',
     finish: 'filter-finish',
     brand: 'filter-brand',
     status: 'filter-status',
@@ -18,33 +19,30 @@ displayResults(foundationsData);
 initializeModal();
 
 function initializeFinder() {
-    // Populate brand filter
-    const brands = [...new Set(foundationsData.map(f => f.brand))].sort();
-    const brandFilter = filterElements.brand;
-    brands.forEach(brand => {
-        const option = document.createElement('option');
-        option.value = brand;
-        option.textContent = brand;
-        brandFilter.appendChild(option);
-    });
+    populateFilter(filterElements.type, 'type');
+    populateFilter(filterElements.form, 'form');
+    populateFilter(filterElements.finish, 'finish');
+    populateFilter(filterElements.brand, 'brand');
 
     for (const [key, element] of Object.entries(filterElements)) {
         if (!element) continue;
 
-        // Determine the correct event
-        let event;
-        if (key === 'search') {
-            event = 'input';
-        } else if (key === 'reset') {
-            event = 'click'; // Buttons use 'click'
-        } else {
-            event = 'change'; // Select dropdowns use 'change'
-        }
-
-        // Determine the correct callback
+        const event = key === 'search' ? 'input' : key === 'reset' ? 'click' : 'change';
         const callback = key === 'reset' ? resetFilters : filterResults;
         element.addEventListener(event, callback);
     }
+}
+
+function populateFilter(select, property) {
+    const values = [...new Set(foundationsData.map(item => item[property]).filter(Boolean))]
+        .sort((a, b) => a.localeCompare(b));
+
+    values.forEach(value => {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = value.replace(/\b[a-z]/g, letter => letter.toUpperCase());
+        select.appendChild(option);
+    });
 }
 
 const filterToggle = document.getElementById('toggle-filters');
@@ -58,6 +56,7 @@ filterToggle.addEventListener('click', function() {
 function filterResults() {
     const searchTerm = filterElements.search?.value.toLowerCase() || '';
     const typeFilter = filterElements.type?.value || '';
+    const formFilter = filterElements.form?.value || '';
     const finishFilter = filterElements.finish?.value || '';
     const brandFilter = filterElements.brand?.value || '';
     const statusFilter = filterElements.status?.value || '';
@@ -69,11 +68,12 @@ function filterResults() {
             foundation.shade.toLowerCase().includes(searchTerm);
 
         const matchesType = !typeFilter || foundation.type === typeFilter;
+        const matchesForm = !formFilter || foundation.form === formFilter;
         const matchesFinish = !finishFilter || foundation.finish === finishFilter;
         const matchesBrand = !brandFilter || foundation.brand === brandFilter;
         const matchesStatus = !statusFilter || foundation.status === statusFilter;
 
-        return matchesSearch && matchesType && matchesFinish && matchesBrand && matchesStatus;
+        return matchesSearch && matchesType && matchesForm && matchesFinish && matchesBrand && matchesStatus;
     });
 
     displayResults(filtered);
@@ -98,7 +98,15 @@ function displayResults(results) {
 
     countDiv.textContent = `Showing ${results.length} product${results.length !== 1 ? 's' : ''}`;
 
-    container.innerHTML = results.map(foundation => `
+    container.innerHTML = results.map(foundation => {
+        const attributes = [
+            `<strong>Product type:</strong> ${foundation.type}`,
+            foundation.form && `<strong>Form:</strong> ${foundation.form}`,
+            foundation.finish && `<strong>Finish:</strong> ${foundation.finish}`,
+        ].filter(Boolean).join(' · ');
+        const notes = foundation.notes ? `<br/><strong>Notes:</strong> ${foundation.notes}` : '';
+
+        return `
         <div class="result-card" data-foundation-id="${foundation.id}" tabindex="0" role="button">
             <div class="result-swatch" style="background-color: ${foundation.color};"></div>
             <div class="result-info">
@@ -106,16 +114,15 @@ function displayResults(results) {
                 <div class="result-product">${foundation.product}</div>
                 <div class="result-shade">${foundation.shade}</div>
                 <div class="result-details">
-                    <strong>Type:</strong> ${foundation.type} • 
-                    <strong>Finish:</strong> ${foundation.finish}
-                    ${foundation.notes ? '<br/><strong>Notes:</strong> ' + foundation.notes : ''}
+                    ${attributes}${notes}
                 </div>
                 <div class="result-badges">
                   ${getStatusBadgeHTML(foundation.status)}
                 </div>
             </div>
         </div>
-    `).join('');
+    `;
+    }).join('');
     
     // Attach click handlers to cards
     document.querySelectorAll('.result-card').forEach(card => {
@@ -248,8 +255,9 @@ function openModal(foundation) {
     document.getElementById('modal-brand').textContent = foundation.brand;
     document.getElementById('modal-product').textContent = foundation.product;
     document.getElementById('modal-shade').textContent = foundation.shade;
-    document.getElementById('modal-finish').textContent = foundation.finish;
-    document.getElementById('modal-type').textContent = foundation.type;
+    document.getElementById('modal-type').textContent = formatFacetValue(foundation.type);
+    document.getElementById('modal-form').textContent = formatFacetValue(foundation.form) || 'Not recorded';
+    document.getElementById('modal-finish').textContent = formatFacetValue(foundation.finish) || 'Not recorded';
     document.getElementById('modal-status').textContent = 
         foundation.status === 'good' ? 'Holy Grail' : 
         foundation.status === 'bad' ? 'Pass' : 
@@ -261,6 +269,10 @@ function openModal(foundation) {
         notesElement.style.display = 'block';
     } else {
         notesElement.style.display = 'none';
+    }
+
+    function formatFacetValue(value = '') {
+        return value.replace(/\b[a-z]/g, letter => letter.toUpperCase());
     }
     
     // Make main content inert while modal is open

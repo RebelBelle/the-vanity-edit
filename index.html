@@ -35,22 +35,21 @@
                     <h2 class="filter-heading">Filter</h2>
                     <div class="filter-row">
                         <div class="filter-field">
-                            <label for="filter-type" class="filter-label">Type</label>
+                            <label for="filter-type" class="filter-label">Product type</label>
                             <select id="filter-type" class="filter-select">
-                                <option value="">All Types</option>
-                                <option value="foundation">Foundation</option>
-                                <option value="concealer">Concealer</option>
+                                <option value="">All Product Types</option>
+                            </select>
+                        </div>
+                        <div class="filter-field">
+                            <label for="filter-form" class="filter-label">Form</label>
+                            <select id="filter-form" class="filter-select">
+                                <option value="">All Forms</option>
                             </select>
                         </div>
                         <div class="filter-field">
                             <label for="filter-finish" class="filter-label">Finish</label>
                             <select id="filter-finish" class="filter-select">
                                 <option value="">All Finishes</option>
-                                <option value="liquid">Liquid</option>
-                                <option value="powder">Powder</option>
-                                <option value="matte">Matte</option>
-                                <option value="dewy">Dewy</option>
-                                <option value="satin">Satin</option>
                             </select>
                         </div>
                         <div class="filter-field">
@@ -109,12 +108,16 @@
                     </div>
                     <div class="modal-info">
                         <div class="info-row">
-                            <span class="info-label">Finish</span>
-                            <span id="modal-finish" class="info-value"></span>
+                            <span class="info-label">Product type</span>
+                            <span id="modal-type" class="info-value"></span>
                         </div>
                         <div class="info-row">
-                            <span class="info-label">Type</span>
-                            <span id="modal-type" class="info-value"></span>
+                            <span class="info-label">Form</span>
+                            <span id="modal-form" class="info-value"></span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Finish</span>
+                            <span id="modal-finish" class="info-value"></span>
                         </div>
                         <div class="info-row">
                             <span class="info-label">Status</span>

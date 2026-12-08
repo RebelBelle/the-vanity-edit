@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DATA_FILE = path.resolve(__dirname, '..', 'data', 'foundationsData.js');
-const FIELD_ORDER = ['id', 'brand', 'product', 'shade', 'color', 'type', 'finish', 'status', 'notes'];
+const FIELD_ORDER = ['id', 'brand', 'product', 'shade', 'color', 'type', 'form', 'finish', 'status', 'notes'];
 
 function orderedKeys(item) {
   const keys = Object.keys(item);
@@ -182,7 +182,7 @@ function validateData(items, { requireSorted = false, requireSequentialIds = fal
   const issues = [];
   const ids = new Set();
   const validHex = /^#[\da-f]{6}$/i;
-  const requiredFields = ['brand', 'product', 'shade', 'type', 'finish', 'status'];
+  const requiredFields = ['brand', 'product', 'shade', 'type', 'status', 'form', 'finish'];
 
   items.forEach((item, index) => {
     const label = `Entry ${index + 1}`;
@@ -192,9 +192,12 @@ function validateData(items, { requireSorted = false, requireSequentialIds = fal
     }
 
     for (const field of requiredFields) {
-      if (typeof item[field] !== 'string' || item[field].trim() === '') {
+      if (typeof item[field] !== 'string' || (field !== 'form' && field !== 'finish' && item[field].trim() === '')) {
         issues.push(`${label} is missing a valid "${field}".`);
       }
+    }
+    if (['liquid', 'powder'].includes(String(item.finish).toLowerCase())) {
+      issues.push(`${label} has "${item.finish}" in finish; record it as form instead.`);
     }
 
     if (!Number.isInteger(item.id) || ids.has(item.id)) {
@@ -253,6 +256,8 @@ function main() {
   const original = new Map(items.map(item => [item, {
     id: item.id,
     color: item.color,
+    form: item.form,
+    finish: item.finish,
     keys: Object.keys(item)
   }]));
   if (options.addFile) {
@@ -278,6 +283,18 @@ function main() {
   }
 
   items.forEach(item => {
+    const oldForm = String(item.form || '').trim();
+    const oldFinish = String(item.finish || '').trim().toLowerCase();
+    item.form = oldForm || (['liquid', 'powder'].includes(oldFinish) ? oldFinish : '');
+    item.finish = ['liquid', 'powder'].includes(oldFinish) ? '' : (item.finish || '');
+
+    if (!item.form) {
+      const product = String(item.product || '');
+      const namedForm = product.match(/\bstick\b/i) ||
+        (!/\bliquid powder\b/i.test(product) && product.match(/\bpowder\b/i));
+      if (namedForm) item.form = namedForm[0].toLowerCase();
+    }
+
     if (options.regenAll) {
       item.color = generateSwatch(item);
     } else if (item.type === 'foundation' && (!item.color || !String(item.color).trim())) {
@@ -309,7 +326,13 @@ function main() {
     if (before.color !== item.color) {
       changes.push(`${item.brand} - ${item.product} - ${item.shade}: color ${before.color || '(blank)'} -> ${item.color}.`);
     }
-    if (before.keys.join(',') !== Object.keys(item).join(',')) {
+    if (before.form !== item.form && item.form) {
+      changes.push(`${item.brand} - ${item.product} - ${item.shade}: form ${before.form || '(not recorded)'} -> ${item.form || '(not recorded)'}.`);
+    }
+    if (before.finish !== item.finish && (before.finish || item.finish)) {
+      changes.push(`${item.brand} - ${item.product} - ${item.shade}: finish ${before.finish || '(not recorded)'} -> ${item.finish || '(not recorded)'}.`);
+    }
+    if (before.keys.includes('form') && before.keys.join(',') !== Object.keys(item).join(',')) {
       changes.push(`${item.brand} - ${item.product} - ${item.shade}: normalized field order.`);
     }
   }

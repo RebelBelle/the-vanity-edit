@@ -51,9 +51,9 @@ Status uses both a label and a mark, never color alone.
 
 ## Layout
 - Page max width 1200px; 32px gutter desktop, 16px phone
-- **Wide screens (900px and up)**: two columns. A sticky filter sidebar on the left (13.5rem, visible labels, Reset) and the results on the right. The result count and the List/Grid toggle sit in a toolbar above the results
+- **Wide screens (900px and up)**: two columns. A sticky filter sidebar on the left (13.5rem, visible labels, Reset) and the results on the right. Filters distinguish Product type (foundation/concealer), Form (liquid/powder/stick), and Finish (matte/dewy/satin/natural). The result count and the List/Grid toggle sit in a toolbar above the results
 - **List view** (default; the last choice is remembered): compact rows split by hairlines. 72px swatch tile, text in the middle, status tag on the right. On phones the tile is 64px and the tag sits under the text
-- **Grid view**: small tiles, `auto-fill` at least 10rem wide, so 5 or 6 per row on desktop and 2 on phones. Type, finish and notes are hidden in grid view and shown in the modal
+- **Grid view**: small tiles, `auto-fill` at least 10rem wide, so 5 or 6 per row on desktop and 2 on phones. Product type, form, finish and notes are hidden in grid view and shown in the modal
 - **Below 900px**: no sidebar. A floating bottom tab bar (Filters, List, Grid, 44px targets) over a white fade so list text doesn't show around it; filters open as a sheet above it
 - **Header**: no rule, 16px below. Logo centred; Search at the top right. "SEARCH" (icon + 12px tracked caps, champagne underline draws on hover) opens into a 20rem underline field with the cursor already in it, a placeholder ("Type a brand, product or shade") and a Close (×) button. The focused field gets a 2px champagne underline. Escape or × clears and closes; leaving it empty closes it; a typed search stays open. Below 900px the button is icon-only and the field opens across the whole header, hiding the logo
 
