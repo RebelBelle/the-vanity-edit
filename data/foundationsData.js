@@ -710,6 +710,18 @@ let foundationsData = [
   {
     "id": 60,
     "brand": "Revlon",
+    "product": "Glimmer Brightening Concealer",
+    "shade": "125",
+    "color": "#dcc6bc",
+    "type": "concealer",
+    "form": "liquid",
+    "finish": "natural",
+    "status": "bad",
+    "notes": "Terrible finish. No matter how I apply it, it creates cracks in my skin. Shade is a little light but good for brighteneing, but formula is awful."
+  },
+  {
+    "id": 61,
+    "brand": "Revlon",
     "product": "Whipped Creme",
     "shade": "200 Sand Beige",
     "color": "#e7ddcf",
@@ -720,7 +732,7 @@ let foundationsData = [
     "notes": "Great coverage. Summer shade."
   },
   {
-    "id": 61,
+    "id": 62,
     "brand": "Revlon",
     "product": "Whipped Creme",
     "shade": "220 Nude",
@@ -732,7 +744,7 @@ let foundationsData = [
     "notes": "Great coverage. Winter shade."
   },
   {
-    "id": 62,
+    "id": 63,
     "brand": "Rimmel",
     "product": "Multi-Tasker Concealer",
     "shade": "030 Light",
@@ -744,7 +756,7 @@ let foundationsData = [
     "notes": "Loved the coverage but realized it dried very cakey. Shade too pale."
   },
   {
-    "id": 63,
+    "id": 64,
     "brand": "Rimmel",
     "product": "Multi-Tasker Concealer",
     "shade": "040 Ivory",
@@ -756,7 +768,7 @@ let foundationsData = [
     "notes": "Shade too pale. Can't remember if this was darker or lighter than 030?"
   },
   {
-    "id": 64,
+    "id": 65,
     "brand": "Rimmel",
     "product": "Multi-Tasker Concealer",
     "shade": "050 Sand",
@@ -768,7 +780,7 @@ let foundationsData = [
     "notes": "Shade nearly perfect, but dried very cakey."
   },
   {
-    "id": 65,
+    "id": 66,
     "brand": "Sephora Collection",
     "product": "Microsmooth Multi-Tasking Baked Face Powder",
     "shade": "15 Fair",
@@ -780,7 +792,7 @@ let foundationsData = [
     "notes": "Used to love this but it's no longer smoothing."
   },
   {
-    "id": 66,
+    "id": 67,
     "brand": "Shiseido",
     "product": "Synchro Skin Self-Refreshing Custom Finish",
     "shade": "150 Lace",
@@ -792,7 +804,7 @@ let foundationsData = [
     "notes": "Depth is good, but too yellow. Finish is too powdery and accentuates texture."
   },
   {
-    "id": 67,
+    "id": 68,
     "brand": "Shiseido",
     "product": "Synchro Skin Self-Refreshing Custom Finish",
     "shade": "160 Shell",
@@ -804,7 +816,7 @@ let foundationsData = [
     "notes": "Shade finder match for NARS Deauville, ΔE 1.09 (very close)."
   },
   {
-    "id": 68,
+    "id": 69,
     "brand": "Smashbox",
     "product": "Studio Skin 24 Hour Wear Hydra",
     "shade": "1.1",
@@ -816,7 +828,7 @@ let foundationsData = [
     "notes": "Great match! Medium, buildable coverage. Hydrating and smooths the skin texture."
   },
   {
-    "id": 69,
+    "id": 70,
     "brand": "Soap & Glory",
     "product": "Kick-Ass",
     "shade": "02W",
@@ -828,7 +840,7 @@ let foundationsData = [
     "notes": "Great match! May be the closest to my skintone? Light-to-medium, buildable coverage."
   },
   {
-    "id": 70,
+    "id": 71,
     "brand": "Tom Ford",
     "product": "Traceless Soft Matte",
     "shade": "2.0 Buff",
@@ -840,7 +852,7 @@ let foundationsData = [
     "notes": "Great match! Could try 1.5 Cream for a rosier shade? Formula a little sheer."
   },
   {
-    "id": 71,
+    "id": 72,
     "brand": "Too Faced",
     "product": "Born This Way 24-Hour Matte",
     "shade": "Light Beige",
@@ -852,7 +864,7 @@ let foundationsData = [
     "notes": "GREAT finish, shade too orange. Try Vanilla or Warm Nude, as they should be lighter."
   },
   {
-    "id": 72,
+    "id": 73,
     "brand": "Too Faced",
     "product": "Born This Way Ethereal Light Illuminating Smoothing",
     "shade": "Graham Cracker",
@@ -864,7 +876,7 @@ let foundationsData = [
     "notes": "Too pale & yellow: gave to Coralie."
   },
   {
-    "id": 73,
+    "id": 74,
     "brand": "Too Faced",
     "product": "Born This Way Super Coverage Multi-Use Sculpting",
     "shade": "Almond",
@@ -876,7 +888,7 @@ let foundationsData = [
     "notes": "Too yellow! Mix with other concealers to make it work."
   },
   {
-    "id": 74,
+    "id": 75,
     "brand": "Urban Decay",
     "product": "Stay Naked The Fix Powder",
     "shade": "40NN",
@@ -888,7 +900,7 @@ let foundationsData = [
     "notes": "Velvet-matte, full coverage. Great summer shade; too dark for winter."
   },
   {
-    "id": 75,
+    "id": 76,
     "brand": "Wander Beauty",
     "product": "Nude Illusion",
     "shade": "Light Medium",
@@ -900,7 +912,7 @@ let foundationsData = [
     "notes": "Shade oxidizes, but lovely finish! Super smooth application! Sadly discontinued."
   },
   {
-    "id": 76,
+    "id": 77,
     "brand": "Wet n Wild",
     "product": "Bare Focus Tinted Hydrator",
     "shade": "Light Medium",
@@ -912,7 +924,7 @@ let foundationsData = [
     "notes": "Dries too dark."
   },
   {
-    "id": 77,
+    "id": 78,
     "brand": "Wet n Wild",
     "product": "Photo Focus Dewy",
     "shade": "Bronze Beige",
@@ -924,7 +936,7 @@ let foundationsData = [
     "notes": "Stinks like paint! Almost perfect but oxidizes a tad too orange."
   },
   {
-    "id": 78,
+    "id": 79,
     "brand": "Wet n Wild",
     "product": "Photo Focus Dewy",
     "shade": "Nude Ivory",
@@ -934,17 +946,5 @@ let foundationsData = [
     "finish": "dewy",
     "status": "bad",
     "notes": "Stinks like paint! Too pale and pink."
-  },
-  {
-    "id": 79,
-    "brand": "Revlon",
-    "product": "Glimmer",
-    "shade": "115 (or 125? need to check)",
-    "color": "liquid",
-    "type": "concealer",
-    "form": "",
-    "finish": "natural",
-    "status": "bad",
-    "notes": "Terrible finish. No matter how I apply it, it creates cracks in my skin. Shade is a little light but good for brighteneing, but formula is awful."
-  },
+  }
 ];
