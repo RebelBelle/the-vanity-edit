@@ -65,12 +65,6 @@
 - **Problem:** The updater edits the data automatically, with nothing to catch a regression.
 - **Done:** Sorting, numbering, blank colors and invalid entries are covered by tests that need no new dependencies.
 
-### 12. Move the old archive files
-- **Problem:** `notes.html` and `Images/` are archives from an older site. The app doesn't use them.
-- **Rules:** Nothing is deleted until a complete copy is confirmed in its new home.
-- **Done:** The archive is safely kept elsewhere, and the repo holds only what the app uses.
-- **Open questions:** Where should the archive live?
-
 ## Later
 
 ### Compare shades
