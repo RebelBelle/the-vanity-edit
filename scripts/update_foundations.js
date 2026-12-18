@@ -301,7 +301,7 @@ function main() {
 
     if (options.regenAll) {
       item.color = generateSwatch(item);
-    } else if (item.type === 'foundation' && (!item.color || !String(item.color).trim())) {
+    } else if (!item.color || !String(item.color).trim()) {
       item.color = generateSwatch(item);
     }
     normalizeFieldOrder(item);

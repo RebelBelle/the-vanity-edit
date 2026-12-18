@@ -1,0 +1,5 @@
+#!/bin/sh
+# Sorts the data, renumbers ids and fills blank swatch colors; invalid data stops the commit
+file=data/foundationsData.js
+git diff --cached --quiet --diff-filter=ACMR -- "$file" && exit 0
+node scripts/update_foundations.js --sort && git add -- "$file"
