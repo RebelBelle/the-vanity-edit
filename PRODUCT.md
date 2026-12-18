@@ -1,7 +1,7 @@
 # The Vanity Edit
 
 ## Name
-The Vanity Edit (was Foundation Tracker). Named to grow beyond foundation into lipstick, blush and the rest of the makeup bag.
+The Vanity Edit. Named to grow beyond foundation into lipstick, blush and the rest of the makeup bag.
 
 ## Users
 Personal beauty & skincare tracker for makeup foundation enthusiasts. Single user, self-administered.
@@ -21,10 +21,10 @@ Clean, chic beauty shop: like browsing a well-edited makeup store, not a spreads
 Inspiration: miamiamine.com, thebeautylookbook.com, beautysense.ca, boutiquekitsch.com (closest match).
 
 ## Anti-references
-- Beige, cream or tinted page backgrounds (they distort shade colour)
+- Pale beige or cream page backgrounds are fine, but darker or tinted shades are unwanted as they take the focus away from the products on the page 
 - Glassy, heavily rounded cards with soft drop shadows (generic "AI" look)
 - Bookish or italic display serifs for headings
-- Dark mode by default (this is a utility tool used in varying light conditions)
+- Dark mode by default, as this is a utility tool used in varying light conditions
 
 ## Strategic Principles
 1. **Speed** — find and filter foundations instantly

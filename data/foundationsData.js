@@ -934,5 +934,17 @@ let foundationsData = [
     "finish": "dewy",
     "status": "bad",
     "notes": "Stinks like paint! Too pale and pink."
-  }
+  },
+  {
+    "id": 79,
+    "brand": "Revlon",
+    "product": "Glimmer",
+    "shade": "115 (or 125? need to check)",
+    "color": "liquid",
+    "type": "concealer",
+    "form": "",
+    "finish": "natural",
+    "status": "bad",
+    "notes": "Terrible finish. No matter how I apply it, it creates cracks in my skin. Shade is a little light but good for brighteneing, but formula is awful."
+  },
 ];
